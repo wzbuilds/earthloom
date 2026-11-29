@@ -1,0 +1,696 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T07:07:08.407Z",
+  "timeZone": "Asia/Shanghai",
+  "status": "live",
+  "seed": 3848530148,
+  "summary": "深处的震动在织面上留下了宽阔回声。",
+  "metrics": {
+    "earthquakeCount": 64,
+    "maxMagnitude": 6.7,
+    "averageDepth": 32.9,
+    "kpIndex": 4,
+    "solarWind": 440,
+    "meanTemperature": 14.9,
+    "meanWind": 10.3,
+    "moonPhase": 0.6632
+  },
+  "palette": {
+    "void": "hsl(230 38% 5%)",
+    "ink": "hsl(208 44% 9%)",
+    "aurora": "hsl(219.11111111111111 88% 65%)",
+    "tide": "hsl(274 76% 61.333333333333336%)",
+    "ember": "hsl(35.28 96% 66%)",
+    "mist": "hsl(4 42% 87%)"
+  },
+  "earthquakes": [
+    {
+      "id": "us6000ue3p",
+      "latitude": 53.7048,
+      "longitude": 157.9928,
+      "depth": 191,
+      "magnitude": 6.7,
+      "place": "62 km NNW of Yelizovo, Russia",
+      "time": "2026-11-28T13:15:07.475Z"
+    },
+    {
+      "id": "us6000ue4w",
+      "latitude": -35.8894,
+      "longitude": 178.3801,
+      "depth": 10,
+      "magnitude": 5.5,
+      "place": "189 km N of Hicks Bay, New Zealand",
+      "time": "2026-11-28T17:10:04.081Z"
+    },
+    {
+      "id": "us6000ue8i",
+      "latitude": 2.734,
+      "longitude": 126.851,
+      "depth": 35,
+      "magnitude": 5.4,
+      "place": "170 km NW of Tobelo, Indonesia",
+      "time": "2026-11-29T01:30:50.463Z"
+    },
+    {
+      "id": "us6000ue72",
+      "latitude": 2.8645,
+      "longitude": 126.9632,
+      "depth": 33.526,
+      "magnitude": 5.2,
+      "place": "171 km NW of Tobelo, Indonesia",
+      "time": "2026-11-28T21:03:26.866Z"
+    },
+    {
+      "id": "us6000ue52",
+      "latitude": -36.0716,
+      "longitude": 178.3801,
+      "depth": 10,
+      "magnitude": 5.2,
+      "place": "169 km N of Hicks Bay, New Zealand",
+      "time": "2026-11-28T17:38:14.430Z"
+    },
+    {
+      "id": "us6000ue96",
+      "latitude": -16.7684,
+      "longitude": 167.1811,
+      "depth": 10,
+      "magnitude": 5.1,
+      "place": "78 km SSW of Lakatoro, Vanuatu",
+      "time": "2026-11-29T04:14:10.013Z"
+    },
+    {
+      "id": "us6000ue8s",
+      "latitude": -35.9585,
+      "longitude": 178.4101,
+      "depth": 10,
+      "magnitude": 5.1,
+      "place": "182 km N of Hicks Bay, New Zealand",
+      "time": "2026-11-29T02:27:59.301Z"
+    },
+    {
+      "id": "us6000ue77",
+      "latitude": 2.7907,
+      "longitude": 126.6526,
+      "depth": 31.172,
+      "magnitude": 5.1,
+      "place": "191 km NW of Tobelo, Indonesia",
+      "time": "2026-11-28T21:14:25.196Z"
+    },
+    {
+      "id": "us6000ue6n",
+      "latitude": 59.632,
+      "longitude": -129.1415,
+      "depth": 10,
+      "magnitude": 5.1,
+      "place": "53 km SSW of Watson Lake, Canada",
+      "time": "2026-11-28T20:13:33.040Z"
+    },
+    {
+      "id": "ci41581136",
+      "latitude": 33.85717,
+      "longitude": -118.45983,
+      "depth": 12.82,
+      "magnitude": 5.01,
+      "place": "5 km SW of Manhattan Beach, CA",
+      "time": "2026-11-28T17:30:29.730Z"
+    },
+    {
+      "id": "us6000ue97",
+      "latitude": 26.3381,
+      "longitude": 127.3433,
+      "depth": 38.294,
+      "magnitude": 5,
+      "place": "36 km WNW of Naha, Japan",
+      "time": "2026-11-29T04:17:11.625Z"
+    },
+    {
+      "id": "us6000ue76",
+      "latitude": 2.8818,
+      "longitude": 126.934,
+      "depth": 35.716,
+      "magnitude": 5,
+      "place": "174 km NW of Tobelo, Indonesia",
+      "time": "2026-11-28T21:12:46.768Z"
+    },
+    {
+      "id": "us6000ue9f",
+      "latitude": 2.8131,
+      "longitude": 126.7744,
+      "depth": 35,
+      "magnitude": 4.9,
+      "place": "182 km NW of Tobelo, Indonesia",
+      "time": "2026-11-29T04:54:24.382Z"
+    },
+    {
+      "id": "us6000ue7w",
+      "latitude": -13.8795,
+      "longitude": 169.4471,
+      "depth": 10,
+      "magnitude": 4.8,
+      "place": "204 km E of Sola, Vanuatu",
+      "time": "2026-11-28T23:31:36.279Z"
+    },
+    {
+      "id": "us6000ue3f",
+      "latitude": 1.3146,
+      "longitude": 127.9534,
+      "depth": 161.068,
+      "magnitude": 4.7,
+      "place": "46 km S of Tobelo, Indonesia",
+      "time": "2026-11-28T11:07:21.794Z"
+    },
+    {
+      "id": "us6000ue32",
+      "latitude": -18.5231,
+      "longitude": -172.7339,
+      "depth": 10,
+      "magnitude": 4.6,
+      "place": "132 km E of Neiafu, Tonga",
+      "time": "2026-11-28T09:16:40.051Z"
+    },
+    {
+      "id": "us6000ue8e",
+      "latitude": 2.8097,
+      "longitude": 126.9891,
+      "depth": 35,
+      "magnitude": 4.5,
+      "place": "164 km NW of Tobelo, Indonesia",
+      "time": "2026-11-29T01:04:20.606Z"
+    },
+    {
+      "id": "us6000ue6v",
+      "latitude": -3.6774,
+      "longitude": 128.2728,
+      "depth": 90.597,
+      "magnitude": 4.5,
+      "place": "10 km ENE of Ambon, Indonesia",
+      "time": "2026-11-28T20:20:34.457Z"
+    },
+    {
+      "id": "ci41581512",
+      "latitude": 33.852,
+      "longitude": -118.47033,
+      "depth": 12.75,
+      "magnitude": 4.5,
+      "place": "7 km WSW of Manhattan Beach, CA",
+      "time": "2026-11-28T19:41:21.010Z"
+    },
+    {
+      "id": "us6000ue69",
+      "latitude": 26.2373,
+      "longitude": 143.6868,
+      "depth": 10,
+      "magnitude": 4.5,
+      "place": "Bonin Islands, Japan region",
+      "time": "2026-11-28T19:25:35.317Z"
+    },
+    {
+      "id": "us6000ue2z",
+      "latitude": 4.7979,
+      "longitude": 94.1555,
+      "depth": 33.891,
+      "magnitude": 4.5,
+      "place": "154 km WSW of Banda Aceh, Indonesia",
+      "time": "2026-11-28T08:30:38.530Z"
+    },
+    {
+      "id": "us6000ue84",
+      "latitude": -31.5256,
+      "longitude": -67.1076,
+      "depth": 118.019,
+      "magnitude": 4.4,
+      "place": "104 km SSE of San Agustín de Valle Fértil, Argentina",
+      "time": "2026-11-29T00:27:25.579Z"
+    },
+    {
+      "id": "us6000ue82",
+      "latitude": -38.139,
+      "longitude": 178.792,
+      "depth": 10,
+      "magnitude": 4.4,
+      "place": "73 km SE of Hicks Bay, New Zealand",
+      "time": "2026-11-29T00:13:32.331Z"
+    },
+    {
+      "id": "us6000ue7n",
+      "latitude": 40.229,
+      "longitude": 141.9897,
+      "depth": 55.482,
+      "magnitude": 4.4,
+      "place": "19 km ENE of Kuji, Japan",
+      "time": "2026-11-28T22:46:41.214Z"
+    },
+    {
+      "id": "us6000ue9g",
+      "latitude": -41.8352,
+      "longitude": 172.6781,
+      "depth": 83.63,
+      "magnitude": 4.3,
+      "place": "57 km SSW of Wakefield, New Zealand",
+      "time": "2026-11-29T04:59:50.212Z"
+    },
+    {
+      "id": "us6000ue5a",
+      "latitude": 41.206,
+      "longitude": 140.5379,
+      "depth": 166.345,
+      "magnitude": 4.3,
+      "place": "5 km NE of Imabetsu, Japan",
+      "time": "2026-11-28T17:51:26.867Z"
+    },
+    {
+      "id": "us6000ue7s",
+      "latitude": 37.4692,
+      "longitude": 72.1539,
+      "depth": 199.577,
+      "magnitude": 4.2,
+      "place": "53 km E of Khorugh, Tajikistan",
+      "time": "2026-11-28T23:01:40.538Z"
+    },
+    {
+      "id": "us6000ue5j",
+      "latitude": 37.2798,
+      "longitude": 78.9142,
+      "depth": 10,
+      "magnitude": 4.2,
+      "place": "13 km E of Zangguy, China",
+      "time": "2026-11-28T18:19:07.378Z"
+    },
+    {
+      "id": "us6000ue4n",
+      "latitude": -21.0834,
+      "longitude": -68.734,
+      "depth": 132.35,
+      "magnitude": 4.2,
+      "place": "52 km WNW of Ollagüe, Chile",
+      "time": "2026-11-28T15:25:10.511Z"
+    },
+    {
+      "id": "us6000ue4l",
+      "latitude": -23.4562,
+      "longitude": -68.2182,
+      "depth": 10,
+      "magnitude": 4.2,
+      "place": "60 km S of San Pedro de Atacama, Chile",
+      "time": "2026-11-28T15:16:59.394Z"
+    },
+    {
+      "id": "us6000ue6i",
+      "latitude": 52.7192,
+      "longitude": -166.6393,
+      "depth": 10,
+      "magnitude": 4.1,
+      "place": "128 km S of Unalaska, Alaska",
+      "time": "2026-11-28T19:04:41.002Z"
+    },
+    {
+      "id": "ci41581824",
+      "latitude": 33.85867,
+      "longitude": -118.47467,
+      "depth": 12.59,
+      "magnitude": 3.97,
+      "place": "7 km WSW of Manhattan Beach, CA",
+      "time": "2026-11-28T22:08:11.540Z"
+    },
+    {
+      "id": "ci41582168",
+      "latitude": 33.85017,
+      "longitude": -118.45517,
+      "depth": 12.35,
+      "magnitude": 3.95,
+      "place": "5 km WSW of Hermosa Beach, CA",
+      "time": "2026-11-29T04:08:59.870Z"
+    },
+    {
+      "id": "ci41581864",
+      "latitude": 33.865,
+      "longitude": -118.4935,
+      "depth": 11.39,
+      "magnitude": 3.93,
+      "place": "8 km WSW of Manhattan Beach, CA",
+      "time": "2026-11-28T22:27:56.350Z"
+    },
+    {
+      "id": "us6000ue9k",
+      "latitude": 47.9898,
+      "longitude": -114.2819,
+      "depth": 22.001,
+      "magnitude": 3.8,
+      "place": "5 km SW of Lakeside, Montana",
+      "time": "2026-11-29T05:10:10.775Z"
+    },
+    {
+      "id": "ci41581448",
+      "latitude": 33.85367,
+      "longitude": -118.4655,
+      "depth": 13.74,
+      "magnitude": 3.77,
+      "place": "6 km SW of Manhattan Beach, CA",
+      "time": "2026-11-28T19:03:29.820Z"
+    },
+    {
+      "id": "ci41581376",
+      "latitude": 33.84867,
+      "longitude": -118.46117,
+      "depth": 13.26,
+      "magnitude": 3.7,
+      "place": "6 km WSW of Hermosa Beach, CA",
+      "time": "2026-11-28T18:30:45.560Z"
+    },
+    {
+      "id": "ci41581272",
+      "latitude": 33.85683,
+      "longitude": -118.4595,
+      "depth": 10.1,
+      "magnitude": 3.68,
+      "place": "5 km SW of Manhattan Beach, CA",
+      "time": "2026-11-28T18:01:36.370Z"
+    },
+    {
+      "id": "ci41581976",
+      "latitude": 33.86067,
+      "longitude": -118.466,
+      "depth": 12.1,
+      "magnitude": 3.5,
+      "place": "6 km WSW of Manhattan Beach, CA",
+      "time": "2026-11-28T23:42:26.410Z"
+    },
+    {
+      "id": "ci41581520",
+      "latitude": 33.84683,
+      "longitude": -118.4895,
+      "depth": 11.68,
+      "magnitude": 3.42,
+      "place": "8 km WSW of Manhattan Beach, CA",
+      "time": "2026-11-28T19:43:04.750Z"
+    },
+    {
+      "id": "ci41582240",
+      "latitude": 33.85183,
+      "longitude": -118.45934,
+      "depth": 12.5,
+      "magnitude": 3.33,
+      "place": "6 km WSW of Hermosa Beach, CA",
+      "time": "2026-11-29T05:07:20.790Z"
+    },
+    {
+      "id": "us6000ue3e",
+      "latitude": 56.6557,
+      "longitude": -147.9649,
+      "depth": 10,
+      "magnitude": 3.3,
+      "place": "282 km ESE of Chiniak, Alaska",
+      "time": "2026-11-28T11:10:50.727Z"
+    },
+    {
+      "id": "pr71540293",
+      "latitude": 19.1046666666667,
+      "longitude": -68.108,
+      "depth": 47.11,
+      "magnitude": 3.24,
+      "place": "65 km NNE of Punta Cana, Dominican Republic",
+      "time": "2026-11-29T03:22:42.870Z"
+    },
+    {
+      "id": "tx2026xkgoex",
+      "latitude": 28.763,
+      "longitude": -99.036,
+      "depth": 7.913,
+      "magnitude": 3,
+      "place": "15 km SSE of Pearsall, Texas",
+      "time": "2026-11-28T08:38:33.572Z"
+    },
+    {
+      "id": "hv75077712",
+      "latitude": 19.2756671905518,
+      "longitude": -155.394332885742,
+      "depth": 29.2399997711182,
+      "magnitude": 2.99,
+      "place": "11 km NE of Pāhala, Hawaii",
+      "time": "2026-11-29T02:55:32.060Z"
+    },
+    {
+      "id": "ci41581392",
+      "latitude": 33.84617,
+      "longitude": -118.48116,
+      "depth": 12.96,
+      "magnitude": 2.97,
+      "place": "8 km WSW of Hermosa Beach, CA",
+      "time": "2026-11-28T18:32:29.920Z"
+    },
+    {
+      "id": "ci41582024",
+      "latitude": 33.85467,
+      "longitude": -118.45067,
+      "depth": 12.2,
+      "magnitude": 2.96,
+      "place": "5 km W of Hermosa Beach, CA",
+      "time": "2026-11-29T00:31:32.340Z"
+    },
+    {
+      "id": "nc75470976",
+      "latitude": 40.2958335876465,
+      "longitude": -124.587669372559,
+      "depth": 21.0599994659424,
+      "magnitude": 2.83,
+      "place": "26 km W of Petrolia, CA",
+      "time": "2026-11-28T19:41:40.050Z"
+    },
+    {
+      "id": "pr71540328",
+      "latitude": 18.6406666666667,
+      "longitude": -66.9018333333333,
+      "depth": 15.79,
+      "magnitude": 2.78,
+      "place": "18 km NNW of Camuy, Puerto Rico",
+      "time": "2026-11-29T06:47:57.910Z"
+    },
+    {
+      "id": "ci41581736",
+      "latitude": 33.84667,
+      "longitude": -118.45867,
+      "depth": 11.83,
+      "magnitude": 2.78,
+      "place": "6 km WSW of Hermosa Beach, CA",
+      "time": "2026-11-28T21:16:29.590Z"
+    },
+    {
+      "id": "ci41581368",
+      "latitude": 33.85767,
+      "longitude": -118.4905,
+      "depth": 10.56,
+      "magnitude": 2.72,
+      "place": "8 km WSW of Manhattan Beach, CA",
+      "time": "2026-11-28T18:29:30.290Z"
+    },
+    {
+      "id": "us6000ue6y",
+      "latitude": 61.0076,
+      "longitude": -138.4946,
+      "depth": 5,
+      "magnitude": 2.7,
+      "place": "176 km NNE of Yakutat, Alaska",
+      "time": "2026-11-28T20:40:26.908Z"
+    },
+    {
+      "id": "us6000ue2m",
+      "latitude": 31.9967,
+      "longitude": -103.8251,
+      "depth": 8.254,
+      "magnitude": 2.7,
+      "place": "34 km SE of Malaga, New Mexico",
+      "time": "2026-11-28T07:10:48.993Z"
+    },
+    {
+      "id": "ci41581384",
+      "latitude": 33.83667,
+      "longitude": -118.486,
+      "depth": 15.96,
+      "magnitude": 2.69,
+      "place": "8 km WSW of Hermosa Beach, CA",
+      "time": "2026-11-28T18:31:33.510Z"
+    },
+    {
+      "id": "hv75077672",
+      "latitude": 19.344,
+      "longitude": -155.179833333333,
+      "depth": 6.47,
+      "magnitude": 2.66,
+      "place": "12 km SSE of Volcano, Hawaii",
+      "time": "2026-11-29T02:01:19.520Z"
+    },
+    {
+      "id": "ci41581144",
+      "latitude": 33.83983,
+      "longitude": -118.47583,
+      "depth": 14.4,
+      "magnitude": 2.63,
+      "place": "7 km WSW of Hermosa Beach, CA",
+      "time": "2026-11-28T17:33:20.960Z"
+    },
+    {
+      "id": "aka2026xpnucr",
+      "latitude": 69.414,
+      "longitude": -143.501,
+      "depth": 2.1,
+      "magnitude": 2.6,
+      "place": "80 km S of Kaktovik, Alaska",
+      "time": "2026-11-29T04:14:37.140Z"
+    },
+    {
+      "id": "ci41581936",
+      "latitude": 33.84467,
+      "longitude": -118.4735,
+      "depth": 13.02,
+      "magnitude": 2.6,
+      "place": "7 km WSW of Hermosa Beach, CA",
+      "time": "2026-11-28T23:15:58.190Z"
+    },
+    {
+      "id": "aka2026xpdgdc",
+      "latitude": 62.678,
+      "longitude": -152.161,
+      "depth": 0.6,
+      "magnitude": 2.6,
+      "place": "74 km WNW of Petersville, Alaska",
+      "time": "2026-11-28T22:59:22.750Z"
+    },
+    {
+      "id": "ci41581488",
+      "latitude": 33.847,
+      "longitude": -118.478,
+      "depth": 12.42,
+      "magnitude": 2.54,
+      "place": "7 km WSW of Hermosa Beach, CA",
+      "time": "2026-11-28T19:27:26.550Z"
+    },
+    {
+      "id": "nc75470926",
+      "latitude": 41.1961669921875,
+      "longitude": -123.376335144043,
+      "depth": 35.3300018310547,
+      "magnitude": 2.54,
+      "place": "22 km SSE of Somes Bar, CA",
+      "time": "2026-11-28T18:07:45.440Z"
+    },
+    {
+      "id": "ci41581616",
+      "latitude": 33.84967,
+      "longitude": -118.4825,
+      "depth": 11.34,
+      "magnitude": 2.53,
+      "place": "8 km WSW of Manhattan Beach, CA",
+      "time": "2026-11-28T20:06:41.010Z"
+    },
+    {
+      "id": "ci41581944",
+      "latitude": 33.84417,
+      "longitude": -118.47067,
+      "depth": 11.39,
+      "magnitude": 2.51,
+      "place": "7 km WSW of Hermosa Beach, CA",
+      "time": "2026-11-28T23:29:42.720Z"
+    },
+    {
+      "id": "aka2026xpjtiq",
+      "latitude": 58.942,
+      "longitude": -151.733,
+      "depth": 35.8,
+      "magnitude": 2.5,
+      "place": "45 km S of Port Graham, Alaska",
+      "time": "2026-11-29T02:15:07.483Z"
+    }
+  ],
+  "weatherSamples": [
+    {
+      "latitude": 64.15,
+      "longitude": -21.94,
+      "temperature": 3.1,
+      "wind": 22
+    },
+    {
+      "latitude": 35.68,
+      "longitude": 139.69,
+      "temperature": 11.2,
+      "wind": 10.5
+    },
+    {
+      "latitude": 1.35,
+      "longitude": 103.82,
+      "temperature": 28.5,
+      "wind": 7.6
+    },
+    {
+      "latitude": -33.87,
+      "longitude": 151.21,
+      "temperature": 21.7,
+      "wind": 12.9
+    },
+    {
+      "latitude": -1.29,
+      "longitude": 36.82,
+      "temperature": 22.1,
+      "wind": 10.9
+    },
+    {
+      "latitude": 51.51,
+      "longitude": -0.13,
+      "temperature": 9.6,
+      "wind": 7.6
+    },
+    {
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "temperature": 5.2,
+      "wind": 11.7
+    },
+    {
+      "latitude": -23.55,
+      "longitude": -46.63,
+      "temperature": 18.2,
+      "wind": 6.8
+    },
+    {
+      "latitude": 31.23,
+      "longitude": 121.47,
+      "temperature": 14.2,
+      "wind": 11.9
+    },
+    {
+      "latitude": 19.43,
+      "longitude": -99.13,
+      "temperature": 9.4,
+      "wind": 8.5
+    },
+    {
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "temperature": 11.5,
+      "wind": 6.1
+    },
+    {
+      "latitude": -34.6,
+      "longitude": -58.38,
+      "temperature": 23.5,
+      "wind": 7.2
+    }
+  ],
+  "sources": [
+    {
+      "label": "USGS Earthquake Hazards Program",
+      "url": "https://earthquake.usgs.gov/fdsnws/event/1/",
+      "status": "live"
+    },
+    {
+      "label": "NOAA Space Weather Prediction Center",
+      "url": "https://services.swpc.noaa.gov/",
+      "status": "live"
+    },
+    {
+      "label": "Open-Meteo",
+      "url": "https://open-meteo.com/",
+      "status": "live"
+    }
+  ]
+}
