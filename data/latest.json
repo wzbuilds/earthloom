@@ -1,605 +1,497 @@
 {
   "schemaVersion": 1,
-  "date": "2026-11-30",
-  "generatedAt": "2026-11-30T07:55:09.945Z",
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T15:51:16.413Z",
   "timeZone": "Asia/Shanghai",
-  "status": "live",
-  "seed": 2940792507,
-  "summary": "深处的震动在织面上留下了宽阔回声。",
+  "status": "partial",
+  "seed": 2280749365,
+  "summary": "今天的地球，在低声而持续地呼吸。",
   "metrics": {
-    "earthquakeCount": 64,
-    "maxMagnitude": 7.4,
-    "averageDepth": 28.2,
-    "kpIndex": 2,
-    "solarWind": 396,
+    "earthquakeCount": 52,
+    "maxMagnitude": 5.2,
+    "averageDepth": 49.4,
+    "kpIndex": 0,
+    "solarWind": 328,
     "meanTemperature": 16,
     "meanWind": 10.1,
-    "moonPhase": 0.6971
+    "moonPhase": 0.7309
   },
   "palette": {
-    "void": "hsl(231 38% 5%)",
-    "ink": "hsl(209 44% 9%)",
-    "aurora": "hsl(208.55555555555554 88% 65%)",
-    "tide": "hsl(275 76% 58.666666666666664%)",
+    "void": "hsl(235 38% 5%)",
+    "ink": "hsl(213 44% 9%)",
+    "aurora": "hsl(201 88% 65%)",
+    "tide": "hsl(279 76% 56%)",
     "ember": "hsl(35.86666666666667 96% 66%)",
-    "mist": "hsl(5 42% 87%)"
+    "mist": "hsl(9 42% 87%)"
   },
   "earthquakes": [
     {
-      "id": "us6000uee5",
-      "latitude": 51.7693,
-      "longitude": 177.1494,
-      "depth": 10,
-      "magnitude": 7.4,
-      "place": "295 km ESE of Attu Station, Alaska",
-      "time": "2026-11-30T03:07:41.480Z"
-    },
-    {
-      "id": "us6000uee7",
-      "latitude": 51.9239,
-      "longitude": 177.1265,
-      "depth": 10,
-      "magnitude": 6,
-      "place": "287 km ESE of Attu Station, Alaska",
-      "time": "2026-11-30T03:12:50.907Z"
-    },
-    {
-      "id": "us6000ueee",
-      "latitude": 51.7667,
-      "longitude": 177.0082,
-      "depth": 10,
-      "magnitude": 5.6,
-      "place": "287 km ESE of Attu Station, Alaska",
-      "time": "2026-11-30T03:35:07.213Z"
-    },
-    {
-      "id": "us6000ueg6",
-      "latitude": 52.178,
-      "longitude": 177.278,
-      "depth": 10,
-      "magnitude": 5.4,
-      "place": "287 km ESE of Attu Station, Alaska",
-      "time": "2026-11-30T06:52:54.844Z"
-    },
-    {
-      "id": "us6000ueea",
-      "latitude": 51.5397,
-      "longitude": 176.7658,
-      "depth": 19.348,
-      "magnitude": 5.4,
-      "place": "284 km ESE of Attu Station, Alaska",
-      "time": "2026-11-30T03:18:11.468Z"
-    },
-    {
-      "id": "us6000uefc",
-      "latitude": 51.6339,
-      "longitude": 176.7996,
-      "depth": 10,
-      "magnitude": 5.3,
-      "place": "281 km ESE of Attu Station, Alaska",
-      "time": "2026-11-30T05:21:59.417Z"
-    },
-    {
-      "id": "us6000uegc",
-      "latitude": -28.1181,
-      "longitude": -178.1296,
-      "depth": 93.38,
-      "magnitude": 5.2,
-      "place": "Kermadec Islands region",
-      "time": "2026-11-30T07:12:25.239Z"
-    },
-    {
-      "id": "us6000uecw",
-      "latitude": -12.8423,
-      "longitude": 166.345,
+      "id": "us6000ueli",
+      "latitude": 51.668,
+      "longitude": 176.6398,
       "depth": 10,
       "magnitude": 5.2,
-      "place": "173 km NW of Sola, Vanuatu",
-      "time": "2026-11-29T20:29:07.811Z"
+      "place": "269 km ESE of Attu Station, Alaska",
+      "time": "2026-11-30T20:24:18.219Z"
     },
     {
-      "id": "us6000uee1",
-      "latitude": 35.598,
-      "longitude": 76.535,
-      "depth": 37.861,
-      "magnitude": 5.1,
-      "place": "78 km NNW of Thang, India",
-      "time": "2026-11-30T02:48:30.339Z"
-    },
-    {
-      "id": "aka2026xrqvtk",
-      "latitude": 51.856,
-      "longitude": 176.991,
-      "depth": 5,
+      "id": "us6000uesn",
+      "latitude": -23.5039,
+      "longitude": 179.0002,
+      "depth": 576.381,
       "magnitude": 5,
-      "place": "281 km ESE of Attu Station, Alaska",
-      "time": "2026-11-30T07:45:43.277Z"
+      "place": "south of the Fiji Islands",
+      "time": "2026-12-01T09:26:47.046Z"
     },
     {
-      "id": "us6000uef8",
-      "latitude": 51.7009,
-      "longitude": 177.2714,
-      "depth": 10,
+      "id": "us6000uemg",
+      "latitude": -58.2571,
+      "longitude": -26.2283,
+      "depth": 122.991,
       "magnitude": 5,
-      "place": "Rat Islands, Aleutian Islands, Alaska",
-      "time": "2026-11-30T05:18:25.936Z"
+      "place": "South Sandwich Islands region",
+      "time": "2026-11-30T21:52:37.421Z"
     },
     {
-      "id": "us6000ued7",
-      "latitude": -7.6218,
-      "longitude": -13.5129,
-      "depth": 10,
-      "magnitude": 5,
-      "place": "104 km ENE of Georgetown, Saint Helena",
-      "time": "2026-11-29T21:48:19.702Z"
-    },
-    {
-      "id": "us6000ueg9",
-      "latitude": 51.6758,
-      "longitude": 177.0918,
+      "id": "us6000uesx",
+      "latitude": 33.472,
+      "longitude": 46.867,
       "depth": 10,
       "magnitude": 4.9,
-      "place": "296 km ESE of Attu Station, Alaska",
-      "time": "2026-11-30T07:04:42.543Z"
+      "place": "45 km ESE of Īlām, Iran",
+      "time": "2026-12-01T09:56:27.454Z"
     },
     {
-      "id": "us6000uefv",
-      "latitude": 52.202,
-      "longitude": 177.2298,
+      "id": "us6000ueny",
+      "latitude": -20.4245,
+      "longitude": -173.3939,
       "depth": 10,
       "magnitude": 4.9,
-      "place": "283 km ESE of Attu Station, Alaska",
-      "time": "2026-11-30T06:25:01.146Z"
+      "place": "121 km ESE of Pangai, Tonga",
+      "time": "2026-11-30T23:29:37.093Z"
     },
     {
-      "id": "us6000uef2",
-      "latitude": 51.5943,
-      "longitude": 176.6219,
+      "id": "us6000uetj",
+      "latitude": 0.1998,
+      "longitude": 121.4886,
+      "depth": 186.324,
+      "magnitude": 4.8,
+      "place": "179 km WSW of Gorontalo, Indonesia",
+      "time": "2026-12-01T12:11:37.376Z"
+    },
+    {
+      "id": "us6000ues2",
+      "latitude": -8.8053,
+      "longitude": 125.1646,
       "depth": 10,
       "magnitude": 4.8,
-      "place": "272 km ESE of Attu Station, Alaska",
-      "time": "2026-11-30T04:55:15.285Z"
+      "place": "21 km NNW of Maliana, Timor Leste",
+      "time": "2026-12-01T07:20:46.193Z"
     },
     {
-      "id": "us6000ueem",
-      "latitude": 52.1443,
-      "longitude": 177.3519,
-      "depth": 10.818,
-      "magnitude": 4.8,
-      "place": "293 km ESE of Attu Station, Alaska",
-      "time": "2026-11-30T03:47:17.933Z"
-    },
-    {
-      "id": "us6000ueey",
-      "latitude": 51.9398,
-      "longitude": 177.2183,
-      "depth": 15.145,
+      "id": "us6000ueky",
+      "latitude": 51.6823,
+      "longitude": 176.7162,
+      "depth": 10,
       "magnitude": 4.7,
-      "place": "292 km ESE of Attu Station, Alaska",
-      "time": "2026-11-30T04:36:02.768Z"
+      "place": "273 km ESE of Attu Station, Alaska",
+      "time": "2026-11-30T19:17:38.723Z"
     },
     {
-      "id": "aka2026xrpnvm",
-      "latitude": 51.875,
-      "longitude": 177.005,
-      "depth": 4.4,
+      "id": "us6000uej0",
+      "latitude": 14.1818,
+      "longitude": -91.5825,
+      "depth": 83.91,
+      "magnitude": 4.7,
+      "place": "26 km WSW of Tiquisate, Guatemala",
+      "time": "2026-11-30T15:50:25.277Z"
+    },
+    {
+      "id": "us6000uepy",
+      "latitude": -18.9213,
+      "longitude": -69.0538,
+      "depth": 128.8,
       "magnitude": 4.6,
-      "place": "281 km ESE of Attu Station, Alaska",
-      "time": "2026-11-30T07:07:25.077Z"
+      "place": "58 km NE of Camiña, Chile",
+      "time": "2026-12-01T01:31:58.936Z"
     },
     {
-      "id": "aka2026xrjakc",
-      "latitude": 57.427,
-      "longitude": -154.488,
-      "depth": 28.4,
-      "magnitude": 4.6,
-      "place": "15 km S of Karluk, Alaska",
-      "time": "2026-11-30T03:51:59.416Z"
-    },
-    {
-      "id": "us6000ueej",
-      "latitude": 51.7895,
-      "longitude": 176.9232,
-      "depth": 10,
-      "magnitude": 4.6,
-      "place": "280 km ESE of Attu Station, Alaska",
-      "time": "2026-11-30T03:24:42.679Z"
-    },
-    {
-      "id": "us6000ueci",
-      "latitude": 7.5906,
-      "longitude": -80.3943,
-      "depth": 10,
-      "magnitude": 4.6,
-      "place": "5 km SSW of Bayano, Panama",
-      "time": "2026-11-29T19:32:42.642Z"
-    },
-    {
-      "id": "us6000ueaf",
-      "latitude": -6.3175,
-      "longitude": 147.3531,
-      "depth": 74.947,
-      "magnitude": 4.6,
-      "place": "59 km NE of Lae, Papua New Guinea",
-      "time": "2026-11-29T08:38:17.301Z"
-    },
-    {
-      "id": "aka2026xroajm",
-      "latitude": 52.125,
-      "longitude": 176.864,
-      "depth": 12.1,
+      "id": "us6000ues7",
+      "latitude": -31.292,
+      "longitude": -68.7568,
+      "depth": 101.714,
       "magnitude": 4.5,
-      "place": "262 km ESE of Attu Station, Alaska",
-      "time": "2026-11-30T06:21:43.276Z"
+      "place": "27 km NW of Albardón, Argentina",
+      "time": "2026-12-01T08:03:53.420Z"
     },
     {
-      "id": "us6000uec7",
-      "latitude": 53.6988,
-      "longitude": 158.034,
-      "depth": 188.452,
-      "magnitude": 4.5,
-      "place": "61 km NNW of Yelizovo, Russia",
-      "time": "2026-11-29T17:04:37.471Z"
+      "id": "nn00927657",
+      "latitude": 39.2964,
+      "longitude": -119.07,
+      "depth": 6,
+      "magnitude": 4.44,
+      "place": "18 km SE of Silver Springs, Nevada",
+      "time": "2026-11-30T18:01:30.621Z"
     },
     {
-      "id": "us6000uebr",
-      "latitude": 0.1226,
-      "longitude": 123.8897,
-      "depth": 168.059,
-      "magnitude": 4.5,
-      "place": "70 km WSW of Modisi, Indonesia",
-      "time": "2026-11-29T15:19:02.767Z"
-    },
-    {
-      "id": "aka2026xrmwhp",
-      "latitude": 51.865,
-      "longitude": 177.146,
-      "depth": 7.6,
+      "id": "us6000uetn",
+      "latitude": 17.819,
+      "longitude": -61.5965,
+      "depth": 28.524,
       "magnitude": 4.4,
-      "place": "291 km ESE of Attu Station, Alaska",
-      "time": "2026-11-30T05:47:07.900Z"
+      "place": "31 km NE of Codrington, Antigua and Barbuda",
+      "time": "2026-12-01T10:32:11.111Z"
     },
     {
-      "id": "aka2026xrkpep",
-      "latitude": 51.773,
-      "longitude": 176.885,
-      "depth": 8.4,
+      "id": "us6000uep7",
+      "latitude": 51.5641,
+      "longitude": 176.5199,
+      "depth": 33.741,
       "magnitude": 4.4,
-      "place": "279 km ESE of Attu Station, Alaska",
-      "time": "2026-11-30T04:38:53.322Z"
+      "place": "268 km ESE of Attu Station, Alaska",
+      "time": "2026-11-30T23:39:56.734Z"
     },
     {
-      "id": "us6000uefi",
-      "latitude": 51.7293,
-      "longitude": 177.0887,
-      "depth": 10,
+      "id": "us6000uekg",
+      "latitude": 36.4207,
+      "longitude": 71.002,
+      "depth": 138.65,
       "magnitude": 4.4,
-      "place": "293 km ESE of Attu Station, Alaska",
-      "time": "2026-11-30T03:54:52.943Z"
+      "place": "51 km SSE of Jurm, Afghanistan",
+      "time": "2026-11-30T18:16:07.254Z"
     },
     {
-      "id": "us6000uedw",
-      "latitude": 6.2609,
-      "longitude": -82.6469,
-      "depth": 10,
-      "magnitude": 4.4,
-      "place": "197 km S of Burica, Panama",
-      "time": "2026-11-30T01:49:09.712Z"
-    },
-    {
-      "id": "us6000ueb2",
-      "latitude": -6.6464,
-      "longitude": 125.5423,
-      "depth": 534.174,
-      "magnitude": 4.4,
-      "place": "209 km N of Metinaro, Timor Leste",
-      "time": "2026-11-29T11:13:56.478Z"
-    },
-    {
-      "id": "aka2026xrnlup",
-      "latitude": 51.768,
-      "longitude": 177.005,
-      "depth": 6.4,
-      "magnitude": 4.3,
-      "place": "286 km ESE of Attu Station, Alaska",
-      "time": "2026-11-30T06:04:56.435Z"
-    },
-    {
-      "id": "aka2026xrllnl",
-      "latitude": 51.589,
-      "longitude": 177.28,
+      "id": "aka2026xshfgw",
+      "latitude": 51.788,
+      "longitude": 177.042,
       "depth": 6.1,
-      "magnitude": 4.3,
-      "place": "Rat Islands, Aleutian Islands, Alaska",
-      "time": "2026-11-30T05:04:37.327Z"
-    },
-    {
-      "id": "us6000uefq",
-      "latitude": 51.5253,
-      "longitude": 176.5733,
-      "depth": 10,
-      "magnitude": 4.3,
-      "place": "274 km ESE of Attu Station, Alaska",
-      "time": "2026-11-30T04:29:20.926Z"
-    },
-    {
-      "id": "aka2026xrpueh",
-      "latitude": 51.811,
-      "longitude": 177.274,
-      "depth": 7,
-      "magnitude": 4.2,
-      "place": "Rat Islands, Aleutian Islands, Alaska",
-      "time": "2026-11-30T07:14:43.418Z"
-    },
-    {
-      "id": "aka2026xrlrzq",
-      "latitude": 51.483,
-      "longitude": 177.008,
-      "depth": 2.3,
-      "magnitude": 4.2,
-      "place": "Rat Islands, Aleutian Islands, Alaska",
-      "time": "2026-11-30T05:12:54.435Z"
-    },
-    {
-      "id": "us6000uef5",
-      "latitude": 51.9744,
-      "longitude": 177.1106,
-      "depth": 5.698,
-      "magnitude": 4.2,
-      "place": "284 km ESE of Attu Station, Alaska",
-      "time": "2026-11-30T04:32:33.438Z"
-    },
-    {
-      "id": "us6000uef4",
-      "latitude": 51.5989,
-      "longitude": 176.819,
-      "depth": 16.064,
-      "magnitude": 4.2,
-      "place": "284 km ESE of Attu Station, Alaska",
-      "time": "2026-11-30T04:28:24.929Z"
-    },
-    {
-      "id": "aka2026xrnbcn",
-      "latitude": 51.984,
-      "longitude": 177.155,
-      "depth": 3.9,
-      "magnitude": 4.1,
-      "place": "286 km ESE of Attu Station, Alaska",
-      "time": "2026-11-30T05:52:35.817Z"
-    },
-    {
-      "id": "aka2026xrlces",
-      "latitude": 51.711,
-      "longitude": 176.97,
-      "depth": 9.1,
-      "magnitude": 4.1,
-      "place": "287 km ESE of Attu Station, Alaska",
-      "time": "2026-11-30T04:53:58.114Z"
-    },
-    {
-      "id": "us6000ueew",
-      "latitude": 51.6564,
-      "longitude": 177.0385,
-      "depth": 24.449,
-      "magnitude": 4.1,
-      "place": "294 km ESE of Attu Station, Alaska",
-      "time": "2026-11-30T03:54:31.742Z"
-    },
-    {
-      "id": "us6000uees",
-      "latitude": 51.6673,
-      "longitude": 177.1727,
-      "depth": 8.629,
-      "magnitude": 4.1,
-      "place": "Rat Islands, Aleutian Islands, Alaska",
-      "time": "2026-11-30T03:51:22.230Z"
-    },
-    {
-      "id": "us6000ueek",
-      "latitude": 51.6562,
-      "longitude": 176.9375,
-      "depth": 10,
-      "magnitude": 4,
+      "magnitude": 4.4,
       "place": "288 km ESE of Attu Station, Alaska",
-      "time": "2026-11-30T03:28:27.923Z"
+      "time": "2026-11-30T15:57:17.249Z"
     },
     {
-      "id": "aka2026xrnqcw",
-      "latitude": 51.837,
-      "longitude": 177.339,
-      "depth": 8,
-      "magnitude": 3.9,
-      "place": "Rat Islands, Aleutian Islands, Alaska",
-      "time": "2026-11-30T06:10:04.095Z"
-    },
-    {
-      "id": "aka2026xrndth",
-      "latitude": 51.834,
-      "longitude": 177.321,
-      "depth": 16.6,
-      "magnitude": 3.9,
-      "place": "Rat Islands, Aleutian Islands, Alaska",
-      "time": "2026-11-30T05:55:50.560Z"
-    },
-    {
-      "id": "us6000uef0",
-      "latitude": 51.7962,
-      "longitude": 177.0005,
+      "id": "us6000ueqp",
+      "latitude": 38.8381,
+      "longitude": 56.5794,
       "depth": 10,
-      "magnitude": 3.8,
-      "place": "285 km ESE of Attu Station, Alaska",
-      "time": "2026-11-30T04:25:20.324Z"
+      "magnitude": 4.3,
+      "place": "30 km ESE of Serdar, Turkmenistan",
+      "time": "2026-12-01T03:34:15.543Z"
     },
     {
-      "id": "aka2026xrpwdq",
-      "latitude": 56.11,
-      "longitude": -153.082,
-      "depth": 21.9,
-      "magnitude": 3.7,
-      "place": "114 km SE of Akhiok, Alaska",
-      "time": "2026-11-30T07:19:21.013Z"
+      "id": "us6000ueqh",
+      "latitude": -31.1051,
+      "longitude": -179.2695,
+      "depth": 245.745,
+      "magnitude": 4.3,
+      "place": "Kermadec Islands region",
+      "time": "2026-12-01T02:38:58.456Z"
     },
     {
-      "id": "aka2026xrorqy",
-      "latitude": 51.87,
-      "longitude": 177.338,
-      "depth": 7.4,
-      "magnitude": 3.7,
+      "id": "aka2026xsppcv",
+      "latitude": 51.536,
+      "longitude": 177.016,
+      "depth": 9.1,
+      "magnitude": 4.3,
+      "place": "299 km ESE of Attu Station, Alaska",
+      "time": "2026-11-30T20:08:18.656Z"
+    },
+    {
+      "id": "aka2026xtijxu",
+      "latitude": 51.799,
+      "longitude": 176.738,
+      "depth": 8.4,
+      "magnitude": 4.2,
+      "place": "268 km ESE of Attu Station, Alaska",
+      "time": "2026-12-01T05:32:18.425Z"
+    },
+    {
+      "id": "us6000ueqc",
+      "latitude": -21.2458,
+      "longitude": -68.6811,
+      "depth": 125.537,
+      "magnitude": 4.2,
+      "place": "44 km W of Ollagüe, Chile",
+      "time": "2026-12-01T02:42:02.219Z"
+    },
+    {
+      "id": "us6000uepe",
+      "latitude": 51.726,
+      "longitude": 176.7881,
+      "depth": 35,
+      "magnitude": 4.2,
+      "place": "275 km ESE of Attu Station, Alaska",
+      "time": "2026-11-30T23:55:40.615Z"
+    },
+    {
+      "id": "aka2026xsoptq",
+      "latitude": 51.721,
+      "longitude": 176.929,
+      "depth": 8.4,
+      "magnitude": 4.2,
+      "place": "284 km ESE of Attu Station, Alaska",
+      "time": "2026-11-30T19:39:20.230Z"
+    },
+    {
+      "id": "aka2026xsmlap",
+      "latitude": 51.859,
+      "longitude": 176.881,
+      "depth": 0.6,
+      "magnitude": 4.2,
+      "place": "274 km ESE of Attu Station, Alaska",
+      "time": "2026-11-30T18:33:50.284Z"
+    },
+    {
+      "id": "aka2026xtdkgy",
+      "latitude": 51.718,
+      "longitude": 177.351,
+      "depth": 6.2,
+      "magnitude": 4.1,
       "place": "Rat Islands, Aleutian Islands, Alaska",
-      "time": "2026-11-30T06:41:42.853Z"
+      "time": "2026-12-01T03:02:44.812Z"
     },
     {
-      "id": "ci41583048",
-      "latitude": 33.84517,
-      "longitude": -118.48067,
-      "depth": 10.42,
-      "magnitude": 3.55,
-      "place": "8 km WSW of Hermosa Beach, CA",
-      "time": "2026-11-30T00:47:32.470Z"
+      "id": "aka2026xsosfy",
+      "latitude": 51.707,
+      "longitude": 177.045,
+      "depth": 8.9,
+      "magnitude": 4.1,
+      "place": "292 km ESE of Attu Station, Alaska",
+      "time": "2026-11-30T19:42:08.969Z"
     },
     {
-      "id": "pr2026333000",
-      "latitude": 19.1795,
-      "longitude": -68.7806,
-      "depth": 21,
-      "magnitude": 3.52,
-      "place": "35 km NE of Miches, Dominican Republic",
-      "time": "2026-11-29T22:36:13.190Z"
+      "id": "aka2026xsnslo",
+      "latitude": 51.828,
+      "longitude": 176.854,
+      "depth": 1.5,
+      "magnitude": 4.1,
+      "place": "274 km ESE of Attu Station, Alaska",
+      "time": "2026-11-30T19:12:27.795Z"
     },
     {
-      "id": "aka2026xritou",
-      "latitude": 61.757,
-      "longitude": -150.12,
+      "id": "aka2026xtdjdi",
+      "latitude": 51.85,
+      "longitude": 177.26,
+      "depth": 9.3,
+      "magnitude": 4,
+      "place": "298 km ESE of Attu Station, Alaska",
+      "time": "2026-12-01T03:01:26.413Z"
+    },
+    {
+      "id": "aka2026xszswh",
+      "latitude": 51.795,
+      "longitude": 177.189,
+      "depth": 10.2,
+      "magnitude": 4,
+      "place": "296 km ESE of Attu Station, Alaska",
+      "time": "2026-12-01T01:12:40.785Z"
+    },
+    {
+      "id": "aka2026xsnuop",
+      "latitude": 51.792,
+      "longitude": 177.143,
+      "depth": 5.9,
+      "magnitude": 4,
+      "place": "294 km ESE of Attu Station, Alaska",
+      "time": "2026-11-30T19:14:50.258Z"
+    },
+    {
+      "id": "us6000uesm",
+      "latitude": 43.7163,
+      "longitude": -127.8353,
+      "depth": 10,
+      "magnitude": 3.9,
+      "place": "285 km WNW of Bandon, Oregon",
+      "time": "2026-12-01T09:07:15.109Z"
+    },
+    {
+      "id": "aka2026xsqgtl",
+      "latitude": 51.372,
+      "longitude": 176.859,
       "depth": 5,
+      "magnitude": 3.8,
+      "place": "Rat Islands, Aleutian Islands, Alaska",
+      "time": "2026-11-30T20:28:44.837Z"
+    },
+    {
+      "id": "aka2026xsjary",
+      "latitude": 51.754,
+      "longitude": 176.739,
+      "depth": 4.9,
+      "magnitude": 3.8,
+      "place": "271 km ESE of Attu Station, Alaska",
+      "time": "2026-11-30T16:51:49.262Z"
+    },
+    {
+      "id": "pr2026334000",
+      "latitude": 18.382,
+      "longitude": -68.794,
+      "depth": 142,
+      "magnitude": 3.77,
+      "place": "13 km WSW of San Rafael del Yuma, Dominican Republic",
+      "time": "2026-11-30T21:52:40.900Z"
+    },
+    {
+      "id": "aka2026xsifvw",
+      "latitude": 51.954,
+      "longitude": 176.869,
+      "depth": 3.9,
+      "magnitude": 3.7,
+      "place": "269 km ESE of Attu Station, Alaska",
+      "time": "2026-11-30T16:27:52.290Z"
+    },
+    {
+      "id": "us6000uenr",
+      "latitude": 51.8354,
+      "longitude": 177.2363,
+      "depth": 10.601,
       "magnitude": 3.5,
-      "place": "4 km WNW of Willow, Alaska",
-      "time": "2026-11-30T03:44:06.949Z"
+      "place": "298 km ESE of Attu Station, Alaska",
+      "time": "2026-11-30T21:46:29.370Z"
     },
     {
-      "id": "aka2026xqpbex",
-      "latitude": 51.33,
-      "longitude": -178.205,
-      "depth": 18.1,
-      "magnitude": 3.5,
-      "place": "124 km WSW of Adak, Alaska",
-      "time": "2026-11-29T17:53:10.603Z"
-    },
-    {
-      "id": "aka2026xrpxui",
-      "latitude": 56.248,
-      "longitude": -153.209,
-      "depth": 39.4,
-      "magnitude": 3.4,
-      "place": "97 km SE of Akhiok, Alaska",
-      "time": "2026-11-30T07:18:44.898Z"
-    },
-    {
-      "id": "aka2026xqcfnk",
-      "latitude": 53.498,
-      "longitude": -164.726,
-      "depth": 10.4,
-      "magnitude": 3.4,
-      "place": "98 km SE of Akutan, Alaska",
-      "time": "2026-11-29T11:28:17.058Z"
-    },
-    {
-      "id": "aka2026xrqana",
-      "latitude": 56.838,
-      "longitude": -153.969,
-      "depth": 31.5,
+      "id": "tx2026xpqmav",
+      "latitude": 32.376,
+      "longitude": -101.654,
+      "depth": 6.0303,
       "magnitude": 3.3,
-      "place": "17 km SE of Akhiok, Alaska",
-      "time": "2026-11-30T07:22:00.994Z"
+      "place": "17 km SSE of Ackerly, Texas",
+      "time": "2026-12-01T07:02:55.498Z"
     },
     {
-      "id": "nc75471581",
-      "latitude": 40.3639984130859,
-      "longitude": -125.240501403809,
-      "depth": 23.0799999237061,
-      "magnitude": 3.25,
-      "place": "81 km W of Petrolia, CA",
-      "time": "2026-11-29T23:37:46.500Z"
-    },
-    {
-      "id": "uu80166726",
-      "latitude": 38.508,
-      "longitude": -112.918833333333,
-      "depth": 4.16,
+      "id": "aka2026xucgdc",
+      "latitude": 63.666,
+      "longitude": -149.346,
+      "depth": 113.1,
       "magnitude": 3.2,
-      "place": "14 km NNE of Milford, Utah",
-      "time": "2026-11-29T20:12:52.850Z"
+      "place": "22 km WSW of Denali Park, Alaska",
+      "time": "2026-12-01T15:27:37.477Z"
     },
     {
-      "id": "pr71540348",
-      "latitude": 19.1056666666667,
-      "longitude": -65.6788333333333,
-      "depth": 6.73,
-      "magnitude": 3.17,
-      "place": "76 km NNE of Suárez, Puerto Rico",
-      "time": "2026-11-29T12:37:26.820Z"
+      "id": "tx2026xpqqbu",
+      "latitude": 32.379,
+      "longitude": -101.652,
+      "depth": 5.7861,
+      "magnitude": 3.2,
+      "place": "17 km SSE of Ackerly, Texas",
+      "time": "2026-12-01T07:04:52.204Z"
     },
     {
-      "id": "tx2026xnbtiv",
-      "latitude": 31.549,
-      "longitude": -104.058,
-      "depth": 6.6125,
-      "magnitude": 3.1,
-      "place": "36 km NW of Toyah, Texas",
-      "time": "2026-11-29T21:27:24.702Z"
+      "id": "pr71540523",
+      "latitude": 19.1555,
+      "longitude": -66.5086666666667,
+      "depth": 24.81,
+      "magnitude": 3.11,
+      "place": "76 km N of Tierras Nuevas Poniente, Puerto Rico",
+      "time": "2026-12-01T05:06:49.860Z"
     },
     {
-      "id": "aka2026xqdsfj",
-      "latitude": 61.647,
-      "longitude": -149.942,
-      "depth": 14.3,
-      "magnitude": 3.1,
-      "place": "6 km WNW of Houston, Alaska",
-      "time": "2026-11-29T12:12:56.922Z"
-    },
-    {
-      "id": "pr71540358",
-      "latitude": 19.0761666666667,
-      "longitude": -65.6671666666667,
-      "depth": 26,
-      "magnitude": 3.05,
-      "place": "74 km NNE of Suárez, Puerto Rico",
-      "time": "2026-11-29T14:15:01.650Z"
-    },
-    {
-      "id": "aka2026xqitxb",
-      "latitude": 63.582,
-      "longitude": -151.04,
-      "depth": 5,
-      "magnitude": 3,
-      "place": "34 km E of Denali National Park, Alaska",
-      "time": "2026-11-29T14:44:51.040Z"
-    },
-    {
-      "id": "ci41582416",
-      "latitude": 33.85833,
-      "longitude": -118.45483,
-      "depth": 12.49,
+      "id": "hv75078357",
+      "latitude": 20.2716666666667,
+      "longitude": -156.387833333333,
+      "depth": 46.79,
       "magnitude": 2.99,
-      "place": "5 km SW of Manhattan Beach, CA",
-      "time": "2026-11-29T08:42:39.450Z"
+      "place": "42 km S of Mākena, Hawaii",
+      "time": "2026-11-30T19:21:47.860Z"
     },
     {
-      "id": "ci41582824",
-      "latitude": 33.848,
-      "longitude": -118.46117,
-      "depth": 11.66,
-      "magnitude": 2.97,
-      "place": "6 km WSW of Hermosa Beach, CA",
-      "time": "2026-11-29T17:19:48.150Z"
-    },
-    {
-      "id": "aka2026xrmvli",
-      "latitude": 56.141,
-      "longitude": -153.082,
-      "depth": 28.4,
+      "id": "aka2026xtidxk",
+      "latitude": 62.031,
+      "longitude": -151.232,
+      "depth": 79.6,
       "magnitude": 2.9,
-      "place": "111 km SE of Akhiok, Alaska",
-      "time": "2026-11-30T05:45:46.894Z"
+      "place": "9 km ENE of Skwentna, Alaska",
+      "time": "2026-12-01T05:25:20.152Z"
+    },
+    {
+      "id": "aka2026xtcirg",
+      "latitude": 58.732,
+      "longitude": -137.559,
+      "depth": 5,
+      "magnitude": 2.9,
+      "place": "92 km NW of Elfin Cove, Alaska",
+      "time": "2026-12-01T02:30:32.138Z"
+    },
+    {
+      "id": "aka2026xsldgx",
+      "latitude": 62.67,
+      "longitude": -152.17,
+      "depth": 5,
+      "magnitude": 2.9,
+      "place": "74 km WNW of Petersville, Alaska",
+      "time": "2026-11-30T17:54:55.390Z"
+    },
+    {
+      "id": "aka2026xskmsd",
+      "latitude": 55.297,
+      "longitude": -158.017,
+      "depth": 5,
+      "magnitude": 2.9,
+      "place": "98 km SE of Perryville, Alaska",
+      "time": "2026-11-30T17:35:52.236Z"
+    },
+    {
+      "id": "nn00927708",
+      "latitude": 39.2797,
+      "longitude": -119.1004,
+      "depth": 4.4567,
+      "magnitude": 2.86,
+      "place": "18 km SE of Silver Springs, Nevada",
+      "time": "2026-12-01T10:50:02.040Z"
+    },
+    {
+      "id": "tx2026xqaubj",
+      "latitude": 32.028,
+      "longitude": -103.278,
+      "depth": 7.3175,
+      "magnitude": 2.8,
+      "place": "12 km SW of Jal, New Mexico",
+      "time": "2026-12-01T12:11:40.015Z"
+    },
+    {
+      "id": "tx2026xptflz",
+      "latitude": 32.379,
+      "longitude": -101.648,
+      "depth": 6.1768,
+      "magnitude": 2.8,
+      "place": "17 km SSE of Ackerly, Texas",
+      "time": "2026-12-01T08:23:07.541Z"
+    },
+    {
+      "id": "nc75472231",
+      "latitude": 38.7861671447754,
+      "longitude": -122.737663269043,
+      "depth": 1.25999999046326,
+      "magnitude": 2.7,
+      "place": "2 km ENE of The Geysers, CA",
+      "time": "2026-12-01T08:30:14.180Z"
+    },
+    {
+      "id": "aka2026xttlxt",
+      "latitude": 62.081,
+      "longitude": -149.628,
+      "depth": 37.9,
+      "magnitude": 2.6,
+      "place": "14 km SE of Susitna North, Alaska",
+      "time": "2026-12-01T11:04:32.605Z"
+    },
+    {
+      "id": "us6000uen0",
+      "latitude": 64.717,
+      "longitude": -140.64,
+      "depth": 10.009,
+      "magnitude": 2.6,
+      "place": "23 km ESE of Eagle Village, Alaska",
+      "time": "2026-11-30T22:32:44.458Z"
+    },
+    {
+      "id": "aka2026xtdedb",
+      "latitude": 59.776,
+      "longitude": -152.644,
+      "depth": 86.4,
+      "magnitude": 2.5,
+      "place": "45 km W of Anchor Point, Alaska",
+      "time": "2026-12-01T02:55:39.333Z"
     }
   ],
   "weatherSamples": [
@@ -690,7 +582,7 @@
     {
       "label": "Open-Meteo",
       "url": "https://open-meteo.com/",
-      "status": "live"
+      "status": "cached"
     }
   ]
 }
