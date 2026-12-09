@@ -1,5 +1,29 @@
 [
   {
+    "date": "2026-12-09",
+    "seed": 3049149382,
+    "summary": "新月留下一块安静的暗面。",
+    "status": "live",
+    "metrics": {
+      "earthquakeCount": 40,
+      "maxMagnitude": 5.4,
+      "averageDepth": 37.4,
+      "kpIndex": 2,
+      "solarWind": 433,
+      "meanTemperature": 13.8,
+      "meanWind": 10.2,
+      "moonPhase": 0.0018
+    },
+    "palette": {
+      "void": "hsl(256 38% 5%)",
+      "ink": "hsl(234 44% 9%)",
+      "aurora": "hsl(233.55555555555554 88% 65%)",
+      "tide": "hsl(300 76% 58.666666666666664%)",
+      "ember": "hsl(34.69333333333333 96% 66%)",
+      "mist": "hsl(30 42% 87%)"
+    }
+  },
+  {
     "date": "2026-12-08",
     "seed": 2704454545,
     "summary": "新月留下一块安静的暗面。",
@@ -1413,30 +1437,6 @@
       "tide": "hsl(266 76% 61.333333333333336%)",
       "ember": "hsl(36.986666666666665 96% 66%)",
       "mist": "hsl(356 42% 87%)"
-    }
-  },
-  {
-    "date": "2026-10-09",
-    "seed": 459059690,
-    "summary": "深处的震动在织面上留下了宽阔回声。",
-    "status": "live",
-    "metrics": {
-      "earthquakeCount": 21,
-      "maxMagnitude": 6.3,
-      "averageDepth": 75.7,
-      "kpIndex": 3,
-      "solarWind": 351,
-      "meanTemperature": 18.1,
-      "meanWind": 8.8,
-      "moonPhase": 0.9362
-    },
-    "palette": {
-      "void": "hsl(248 38% 5%)",
-      "ink": "hsl(226 44% 9%)",
-      "aurora": "hsl(231.33333333333334 88% 65%)",
-      "tide": "hsl(292 76% 60%)",
-      "ember": "hsl(36.986666666666665 96% 66%)",
-      "mist": "hsl(22 42% 87%)"
     }
   }
 ]
