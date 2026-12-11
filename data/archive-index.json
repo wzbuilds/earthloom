@@ -1,5 +1,29 @@
 [
   {
+    "date": "2026-12-11",
+    "seed": 3834174200,
+    "summary": "新月留下一块安静的暗面。",
+    "status": "live",
+    "metrics": {
+      "earthquakeCount": 47,
+      "maxMagnitude": 5.2,
+      "averageDepth": 62.4,
+      "kpIndex": 2,
+      "solarWind": 417,
+      "meanTemperature": 14.4,
+      "meanWind": 8,
+      "moonPhase": 0.0696
+    },
+    "palette": {
+      "void": "hsl(260 38% 5%)",
+      "ink": "hsl(238 44% 9%)",
+      "aurora": "hsl(237.55555555555554 88% 65%)",
+      "tide": "hsl(304 76% 58.666666666666664%)",
+      "ember": "hsl(35.013333333333335 96% 66%)",
+      "mist": "hsl(34 42% 87%)"
+    }
+  },
+  {
     "date": "2026-12-10",
     "seed": 3774878750,
     "summary": "新月留下一块安静的暗面。",
@@ -1413,30 +1437,6 @@
       "tide": "hsl(282 76% 58.666666666666664%)",
       "ember": "hsl(37.306666666666665 96% 66%)",
       "mist": "hsl(12 42% 87%)"
-    }
-  },
-  {
-    "date": "2026-10-11",
-    "seed": 4257667761,
-    "summary": "磁暴把今天织成了明亮的极光。",
-    "status": "live",
-    "metrics": {
-      "earthquakeCount": 46,
-      "maxMagnitude": 5.3,
-      "averageDepth": 69.4,
-      "kpIndex": 6,
-      "solarWind": 630,
-      "meanTemperature": 17.2,
-      "meanWind": 9.2,
-      "moonPhase": 0.0039
-    },
-    "palette": {
-      "void": "hsl(261 38% 5%)",
-      "ink": "hsl(239 44% 9%)",
-      "aurora": "hsl(261.6666666666667 88% 65%)",
-      "tide": "hsl(305 76% 64%)",
-      "ember": "hsl(36.50666666666667 96% 66%)",
-      "mist": "hsl(35 42% 87%)"
     }
   }
 ]

@@ -1,472 +1,526 @@
 {
   "schemaVersion": 1,
-  "date": "2026-12-10",
-  "generatedAt": "2026-12-10T14:16:00.312Z",
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T14:52:13.849Z",
   "timeZone": "Asia/Shanghai",
   "status": "live",
-  "seed": 3774878750,
+  "seed": 3834174200,
   "summary": "新月留下一块安静的暗面。",
   "metrics": {
-    "earthquakeCount": 41,
-    "maxMagnitude": 5.9,
-    "averageDepth": 67.3,
+    "earthquakeCount": 47,
+    "maxMagnitude": 5.2,
+    "averageDepth": 62.4,
     "kpIndex": 2,
-    "solarWind": 360,
-    "meanTemperature": 13.9,
-    "meanWind": 11.7,
-    "moonPhase": 0.0357
+    "solarWind": 417,
+    "meanTemperature": 14.4,
+    "meanWind": 8,
+    "moonPhase": 0.0696
   },
   "palette": {
-    "void": "hsl(242 38% 5%)",
-    "ink": "hsl(220 44% 9%)",
-    "aurora": "hsl(219.55555555555554 88% 65%)",
-    "tide": "hsl(286 76% 58.666666666666664%)",
-    "ember": "hsl(34.74666666666667 96% 66%)",
-    "mist": "hsl(16 42% 87%)"
+    "void": "hsl(260 38% 5%)",
+    "ink": "hsl(238 44% 9%)",
+    "aurora": "hsl(237.55555555555554 88% 65%)",
+    "tide": "hsl(304 76% 58.666666666666664%)",
+    "ember": "hsl(35.013333333333335 96% 66%)",
+    "mist": "hsl(34 42% 87%)"
   },
   "earthquakes": [
     {
-      "id": "us6000uh7x",
-      "latitude": -48.8764,
-      "longitude": 123.7123,
-      "depth": 10,
-      "magnitude": 5.9,
-      "place": "western Indian-Antarctic Ridge",
-      "time": "2026-12-09T14:49:05.132Z"
+      "id": "aka2026yltogv",
+      "latitude": 65.228,
+      "longitude": -149.4,
+      "depth": 5,
+      "magnitude": 5.2,
+      "place": "8 km NNW of Minto, Alaska",
+      "time": "2026-12-11T05:00:44.616Z"
     },
     {
-      "id": "us6000uhe5",
-      "latitude": -15.4948,
-      "longitude": -174.8281,
-      "depth": 273.043,
+      "id": "us7000u5lg",
+      "latitude": 51.6345,
+      "longitude": 179.9356,
+      "depth": 10,
       "magnitude": 5.1,
-      "place": "121 km WNW of Hihifo, Tonga",
-      "time": "2026-12-10T02:07:37.210Z"
+      "place": "238 km W of Adak, Alaska",
+      "time": "2026-12-11T13:20:00.264Z"
     },
     {
-      "id": "us6000uhct",
-      "latitude": -5.825,
-      "longitude": 150.0895,
-      "depth": 99.076,
+      "id": "us6000uhhj",
+      "latitude": -7.9559,
+      "longitude": 130.2902,
+      "depth": 10,
       "magnitude": 5.1,
-      "place": "30 km S of Kimbe, Papua New Guinea",
-      "time": "2026-12-09T21:41:44.919Z"
+      "place": "Pulau Pulau Tanimbar, Indonesia",
+      "time": "2026-12-10T16:22:13.584Z"
     },
     {
-      "id": "us6000uhdh",
-      "latitude": -30.1991,
-      "longitude": -177.4924,
-      "depth": 10,
+      "id": "us7000u5ld",
+      "latitude": 41.6642,
+      "longitude": 141.998,
+      "depth": 88.951,
       "magnitude": 5,
-      "place": "Kermadec Islands, New Zealand",
-      "time": "2026-12-09T23:45:49.493Z"
+      "place": "77 km ENE of Mutsu, Japan",
+      "time": "2026-12-11T12:58:22.665Z"
     },
     {
-      "id": "us6000uhb3",
-      "latitude": -8.5909,
-      "longitude": 111.4983,
-      "depth": 64.449,
+      "id": "us7000u5ic",
+      "latitude": -7.0379,
+      "longitude": 155.3498,
+      "depth": 35,
       "magnitude": 5,
-      "place": "61 km SSW of Trenggalek, Indonesia",
-      "time": "2026-12-09T18:01:23.179Z"
+      "place": "81 km S of Panguna, Papua New Guinea",
+      "time": "2026-12-11T02:17:07.302Z"
     },
     {
-      "id": "us6000uhf7",
-      "latitude": 51.5729,
-      "longitude": 176.5344,
-      "depth": 10,
-      "magnitude": 4.9,
-      "place": "269 km ESE of Attu Station, Alaska",
-      "time": "2026-12-10T07:39:42.678Z"
+      "id": "us7000u5k4",
+      "latitude": 38.4865,
+      "longitude": 142.0541,
+      "depth": 55.523,
+      "magnitude": 4.8,
+      "place": "53 km E of Onagawa Chō, Japan",
+      "time": "2026-12-11T07:40:24.492Z"
     },
     {
-      "id": "us6000uhet",
-      "latitude": -13.8232,
-      "longitude": 165.3717,
+      "id": "us7000u5je",
+      "latitude": 28.4659,
+      "longitude": 94.5294,
       "depth": 10,
-      "magnitude": 4.9,
-      "place": "227 km NW of Port-Olry, Vanuatu",
-      "time": "2026-12-10T05:09:48.093Z"
+      "magnitude": 4.8,
+      "place": "16 km ESE of Shi Yomi, India",
+      "time": "2026-12-11T05:46:54.753Z"
     },
     {
-      "id": "us6000uhc0",
-      "latitude": -16.7422,
-      "longitude": 167.0577,
+      "id": "us6000uhj2",
+      "latitude": 33.8244,
+      "longitude": 82.4206,
       "depth": 10,
+      "magnitude": 4.7,
+      "place": "296 km S of Aqqan, China",
+      "time": "2026-12-10T18:01:12.412Z"
+    },
+    {
+      "id": "us6000uhhs",
+      "latitude": -24.0022,
+      "longitude": -66.6829,
+      "depth": 192.303,
+      "magnitude": 4.7,
+      "place": "44 km WNW of San Antonio de los Cobres, Argentina",
+      "time": "2026-12-10T16:56:47.800Z"
+    },
+    {
+      "id": "us7000u5im",
+      "latitude": -23.8559,
+      "longitude": 179.3795,
+      "depth": 601.711,
       "magnitude": 4.6,
-      "place": "80 km SSW of Lakatoro, Vanuatu",
-      "time": "2026-12-09T20:21:12.165Z"
-    },
-    {
-      "id": "us6000uhb2",
-      "latitude": 51.4695,
-      "longitude": 177.0245,
-      "depth": 16.998,
-      "magnitude": 4.6,
-      "place": "Rat Islands, Aleutian Islands, Alaska",
-      "time": "2026-12-09T17:56:56.409Z"
-    },
-    {
-      "id": "us6000uhau",
-      "latitude": 25.2015,
-      "longitude": 95.0957,
-      "depth": 106.585,
-      "magnitude": 4.6,
-      "place": "79 km SE of Phek, India",
-      "time": "2026-12-09T17:32:00.651Z"
-    },
-    {
-      "id": "us6000uhgd",
-      "latitude": -18.8971,
-      "longitude": -178.0828,
-      "depth": 504.956,
-      "magnitude": 4.5,
-      "place": "289 km ESE of Levuka, Fiji",
-      "time": "2026-12-10T11:04:38.707Z"
-    },
-    {
-      "id": "us6000uhdn",
-      "latitude": 35.4048,
-      "longitude": 23.7425,
-      "depth": 10,
-      "magnitude": 4.5,
-      "place": "12 km SE of Kíssamos, Greece",
-      "time": "2026-12-10T00:17:23.110Z"
-    },
-    {
-      "id": "us6000uhd0",
-      "latitude": 4.995,
-      "longitude": -77.9126,
-      "depth": 10,
-      "magnitude": 4.5,
-      "place": "60 km W of Pizarro, Colombia",
-      "time": "2026-12-09T22:28:35.760Z"
-    },
-    {
-      "id": "us6000uhaa",
-      "latitude": -22.3683,
-      "longitude": 171.0758,
-      "depth": 86.874,
-      "magnitude": 4.5,
-      "place": "southeast of the Loyalty Islands",
-      "time": "2026-12-09T16:47:26.248Z"
-    },
-    {
-      "id": "us6000uh99",
-      "latitude": -31.2547,
-      "longitude": -69.199,
-      "depth": 117.509,
-      "magnitude": 4.5,
-      "place": "22 km ENE of Calingasta, Argentina",
-      "time": "2026-12-09T16:07:04.524Z"
-    },
-    {
-      "id": "us6000uh9k",
-      "latitude": -25.3327,
-      "longitude": 179.93,
-      "depth": 510.008,
-      "magnitude": 4.5,
       "place": "south of the Fiji Islands",
-      "time": "2026-12-09T14:26:08.713Z"
+      "time": "2026-12-11T03:11:20.345Z"
     },
     {
-      "id": "us6000uhd1",
-      "latitude": 35.0532,
-      "longitude": 23.6538,
-      "depth": 48.992,
+      "id": "us6000uhkr",
+      "latitude": 10.6966,
+      "longitude": -66.6947,
+      "depth": 10,
+      "magnitude": 4.6,
+      "place": "19 km ENE of Caraballeda, Venezuela",
+      "time": "2026-12-10T21:21:23.250Z"
+    },
+    {
+      "id": "us7000u5i7",
+      "latitude": 46.2334,
+      "longitude": 153.2088,
+      "depth": 10,
+      "magnitude": 4.5,
+      "place": "Kuril Islands",
+      "time": "2026-12-11T01:44:32.297Z"
+    },
+    {
+      "id": "us7000u5kn",
+      "latitude": -20.3282,
+      "longitude": -177.9251,
+      "depth": 539.612,
       "magnitude": 4.4,
-      "place": "19 km S of Palaióchora, Greece",
-      "time": "2026-12-09T22:35:00.777Z"
+      "place": "288 km WNW of Houma, Tonga",
+      "time": "2026-12-11T09:04:24.249Z"
     },
     {
-      "id": "us6000uhff",
-      "latitude": 29.8794,
-      "longitude": 80.4532,
-      "depth": 19.657,
+      "id": "us7000u5k1",
+      "latitude": 17.3145,
+      "longitude": -94.4045,
+      "depth": 155.96,
+      "magnitude": 4.4,
+      "place": "6 km NE of Poblado 10, Mexico",
+      "time": "2026-12-11T07:13:10.971Z"
+    },
+    {
+      "id": "us7000u5l9",
+      "latitude": 36.2849,
+      "longitude": 71.1404,
+      "depth": 91.569,
       "magnitude": 4.3,
-      "place": "7 km WNW of Dhārchula, India",
-      "time": "2026-12-10T08:04:36.879Z"
+      "place": "56 km SW of Ashkāsham, Afghanistan",
+      "time": "2026-12-11T12:22:31.722Z"
     },
     {
-      "id": "us6000uhe3",
-      "latitude": 10.1472,
-      "longitude": -84.3942,
-      "depth": 69.076,
+      "id": "us7000u5ia",
+      "latitude": 43.2758,
+      "longitude": 147.1939,
+      "depth": 69.742,
       "magnitude": 4.3,
-      "place": "4 km S of Zarcero, Costa Rica",
-      "time": "2026-12-10T02:06:39.272Z"
+      "place": "69 km SSE of Shikotan, Russia",
+      "time": "2026-12-11T02:03:18.148Z"
     },
     {
-      "id": "us6000uhfe",
-      "latitude": 51.4833,
-      "longitude": -179.9775,
-      "depth": 5.679,
-      "magnitude": 4,
-      "place": "235 km WSW of Adak, Alaska",
-      "time": "2026-12-10T05:19:12.210Z"
+      "id": "us7000u5hr",
+      "latitude": -37.0366,
+      "longitude": -74.0294,
+      "depth": 15.977,
+      "magnitude": 4.3,
+      "place": "67 km WNW of Arauco, Chile",
+      "time": "2026-12-11T00:33:43.161Z"
     },
     {
-      "id": "us6000uhfh",
-      "latitude": 51.4967,
-      "longitude": -179.9813,
-      "depth": 7.046,
-      "magnitude": 3.8,
-      "place": "235 km WSW of Adak, Alaska",
-      "time": "2026-12-10T06:13:08.037Z"
+      "id": "us7000u5jx",
+      "latitude": -24.2152,
+      "longitude": -67.1302,
+      "depth": 178.197,
+      "magnitude": 4.2,
+      "place": "82 km W of San Antonio de los Cobres, Argentina",
+      "time": "2026-12-11T07:02:15.396Z"
     },
     {
-      "id": "ci41588016",
-      "latitude": 34.85017,
-      "longitude": -116.3995,
-      "depth": 1.4,
-      "magnitude": 3.78,
-      "place": "26 km WNW of Ludlow, CA",
-      "time": "2026-12-10T03:09:35.020Z"
+      "id": "us7000u5jy",
+      "latitude": 51.7386,
+      "longitude": 177.0821,
+      "depth": 10,
+      "magnitude": 4.2,
+      "place": "292 km ESE of Attu Station, Alaska",
+      "time": "2026-12-11T05:42:06.747Z"
     },
     {
-      "id": "ci41588184",
-      "latitude": 36.03183,
-      "longitude": -117.77367,
-      "depth": 1.44,
-      "magnitude": 3.76,
-      "place": "16 km E of Coso Junction, CA",
-      "time": "2026-12-10T11:03:09.040Z"
+      "id": "aka2026ylqbik",
+      "latitude": 51.886,
+      "longitude": 177.422,
+      "depth": 5,
+      "magnitude": 4.2,
+      "place": "Rat Islands, Aleutian Islands, Alaska",
+      "time": "2026-12-11T03:15:50.545Z"
     },
     {
-      "id": "us6000uhfk",
-      "latitude": 54.1789,
-      "longitude": -161.1446,
-      "depth": 14.056,
+      "id": "us7000u5ht",
+      "latitude": 38.1933,
+      "longitude": 45.7538,
+      "depth": 10,
+      "magnitude": 4.2,
+      "place": "26 km S of Marand, Iran",
+      "time": "2026-12-11T00:49:06.294Z"
+    },
+    {
+      "id": "aka2026ylhhxq",
+      "latitude": 51.481,
+      "longitude": -179.98,
+      "depth": 3.5,
       "magnitude": 3.7,
-      "place": "124 km SE of King Cove, Alaska",
-      "time": "2026-12-10T06:05:40.285Z"
+      "place": "235 km WSW of Adak, Alaska",
+      "time": "2026-12-10T22:53:34.824Z"
     },
     {
-      "id": "aka2026yjuvbx",
-      "latitude": 61.735,
-      "longitude": -150.887,
-      "depth": 76.6,
-      "magnitude": 3.4,
-      "place": "29 km NW of Susitna, Alaska",
-      "time": "2026-12-10T03:39:23.861Z"
+      "id": "pr2026345001",
+      "latitude": 18.4986,
+      "longitude": -68.411,
+      "depth": 129,
+      "magnitude": 3.55,
+      "place": "9 km S of Punta Cana, Dominican Republic",
+      "time": "2026-12-11T03:42:19.570Z"
     },
     {
-      "id": "aka2026yjgvvw",
-      "latitude": 51.482,
-      "longitude": 177.078,
-      "depth": 10.1,
-      "magnitude": 3.4,
-      "place": "Rat Islands, Aleutian Islands, Alaska",
-      "time": "2026-12-09T20:40:24.490Z"
+      "id": "pr2026345000",
+      "latitude": 18.0763,
+      "longitude": -65.3566,
+      "depth": 22,
+      "magnitude": 3.54,
+      "place": "12 km SE of Isabel Segunda, Puerto Rico",
+      "time": "2026-12-11T02:41:14.250Z"
     },
     {
-      "id": "nc75475941",
-      "latitude": 37.661,
-      "longitude": -122.5,
-      "depth": 9.95,
-      "magnitude": 3.37,
-      "place": "4 km WSW of Colma, CA",
-      "time": "2026-12-09T16:06:47.990Z"
-    },
-    {
-      "id": "pr71541213",
-      "latitude": 18.9025,
-      "longitude": -64.9816666666667,
-      "depth": 20.45,
-      "magnitude": 3.29,
-      "place": "62 km N of Charlotte Amalie, U.S. Virgin Islands",
-      "time": "2026-12-09T15:39:36.510Z"
-    },
-    {
-      "id": "pr71541233",
-      "latitude": 18.884,
-      "longitude": -65.025,
-      "depth": 30.85,
+      "id": "pr71541298",
+      "latitude": 17.5888333333333,
+      "longitude": -64.5591666666667,
+      "depth": 71.81,
       "magnitude": 3.25,
-      "place": "60 km N of Charlotte Amalie, U.S. Virgin Islands",
-      "time": "2026-12-10T05:25:59.170Z"
+      "place": "23 km SE of Christiansted, U.S. Virgin Islands",
+      "time": "2026-12-10T21:34:48.790Z"
     },
     {
-      "id": "tx2026yfgzgl",
-      "latitude": 31.623,
-      "longitude": -104.341,
-      "depth": 6.0999,
+      "id": "aka2026yluewz",
+      "latitude": 65.217,
+      "longitude": -149.407,
+      "depth": 0.5,
+      "magnitude": 3.2,
+      "place": "7 km NNW of Minto, Alaska",
+      "time": "2026-12-11T05:19:54.752Z"
+    },
+    {
+      "id": "us7000u5hs",
+      "latitude": 19.4054,
+      "longitude": -68.8398,
+      "depth": 10,
+      "magnitude": 3.2,
+      "place": "51 km NNE of Miches, Dominican Republic",
+      "time": "2026-12-11T00:35:42.369Z"
+    },
+    {
+      "id": "aka2026ykvcln",
+      "latitude": 62.514,
+      "longitude": -150.179,
+      "depth": 68.2,
+      "magnitude": 3.2,
+      "place": "8 km NNW of Chase, Alaska",
+      "time": "2026-12-10T16:47:29.531Z"
+    },
+    {
+      "id": "hv75083422",
+      "latitude": 19.9605,
+      "longitude": -155.835333333333,
+      "depth": 9.68,
+      "magnitude": 3.12,
+      "place": "1 km S of Puako, Hawaii",
+      "time": "2026-12-11T04:47:02.480Z"
+    },
+    {
+      "id": "aka2026ylclqo",
+      "latitude": 59.813,
+      "longitude": -151.459,
+      "depth": 72.7,
+      "magnitude": 3.1,
+      "place": "8 km E of Nikolaevsk, Alaska",
+      "time": "2026-12-10T20:27:57.158Z"
+    },
+    {
+      "id": "pr71541253",
+      "latitude": 19.1568333333333,
+      "longitude": -67.1801666666667,
+      "depth": 20.89,
+      "magnitude": 3.05,
+      "place": "74 km N of San Antonio, Puerto Rico",
+      "time": "2026-12-10T18:36:37.570Z"
+    },
+    {
+      "id": "aka2026ylusym",
+      "latitude": 65.178,
+      "longitude": -149.296,
+      "depth": 5,
       "magnitude": 3,
-      "place": "61 km S of Whites City, New Mexico",
-      "time": "2026-12-09T19:25:23.776Z"
+      "place": "3 km NE of Minto, Alaska",
+      "time": "2026-12-11T05:36:10.076Z"
     },
     {
-      "id": "aka2026yjcygf",
-      "latitude": 57.991,
-      "longitude": -154.483,
-      "depth": 79.2,
-      "magnitude": 3,
-      "place": "47 km N of Karluk, Alaska",
-      "time": "2026-12-09T18:43:10.354Z"
+      "id": "aka2026ymmyyo",
+      "latitude": 56.858,
+      "longitude": -155.817,
+      "depth": 10.9,
+      "magnitude": 2.9,
+      "place": "100 km W of Akhiok, Alaska",
+      "time": "2026-12-11T14:42:53.110Z"
     },
     {
-      "id": "aka2026yjqsyg",
-      "latitude": 60.303,
-      "longitude": -151.104,
-      "depth": 49.8,
+      "id": "aka2026ylhpud",
+      "latitude": 63.241,
+      "longitude": -150.321,
+      "depth": 121.2,
       "magnitude": 2.8,
-      "place": "10 km ESE of Kasilof, Alaska",
-      "time": "2026-12-10T01:36:53.930Z"
+      "place": "70 km WSW of Cantwell, Alaska",
+      "time": "2026-12-10T23:02:39.687Z"
     },
     {
-      "id": "aka2026yiyoof",
-      "latitude": 51.826,
-      "longitude": 177.345,
-      "depth": 4.4,
-      "magnitude": 2.8,
-      "place": "Rat Islands, Aleutian Islands, Alaska",
-      "time": "2026-12-09T16:32:04.084Z"
-    },
-    {
-      "id": "aka2026ykhmqn",
-      "latitude": 60.852,
-      "longitude": -147.603,
-      "depth": 17.7,
-      "magnitude": 2.7,
-      "place": "50 km W of Tatitlek, Alaska",
-      "time": "2026-12-10T09:59:41.050Z"
-    },
-    {
-      "id": "aka2026yjxqhx",
-      "latitude": 61.188,
-      "longitude": -150.834,
-      "depth": 59.2,
-      "magnitude": 2.7,
-      "place": "14 km ENE of Beluga, Alaska",
-      "time": "2026-12-10T05:03:48.345Z"
-    },
-    {
-      "id": "aka2026yjsvta",
-      "latitude": 60.231,
-      "longitude": -150.949,
-      "depth": 55.5,
-      "magnitude": 2.7,
-      "place": "21 km ESE of Kasilof, Alaska",
-      "time": "2026-12-10T02:40:05.491Z"
-    },
-    {
-      "id": "aka2026yjmria",
-      "latitude": 56.874,
-      "longitude": -153.683,
-      "depth": 34.3,
-      "magnitude": 2.7,
-      "place": "30 km ESE of Akhiok, Alaska",
-      "time": "2026-12-09T23:35:04.042Z"
-    },
-    {
-      "id": "pr71541248",
-      "latitude": 18.0896666666667,
-      "longitude": -67.1613333333333,
-      "depth": 7.5,
-      "magnitude": 2.66,
+      "id": "pr71541353",
+      "latitude": 18.091,
+      "longitude": -67.164,
+      "depth": 7.69,
+      "magnitude": 2.72,
       "place": "1 km WNW of Cabo Rojo, Puerto Rico",
-      "time": "2026-12-10T11:29:18.810Z"
+      "time": "2026-12-11T06:49:30.710Z"
     },
     {
-      "id": "hv75082957",
-      "latitude": 19.1895008087158,
-      "longitude": -155.511001586914,
-      "depth": 29.6599998474121,
-      "magnitude": 2.5,
-      "place": "3 km WSW of Pāhala, Hawaii",
-      "time": "2026-12-10T10:13:22.650Z"
+      "id": "nc75476661",
+      "latitude": 36.0045013427734,
+      "longitude": -120.56600189209,
+      "depth": 4.15999984741211,
+      "magnitude": 2.71,
+      "place": "17 km NW of Parkfield, CA",
+      "time": "2026-12-11T03:09:04.620Z"
     },
     {
-      "id": "aka2026yjzdrr",
-      "latitude": 58.784,
-      "longitude": -154.671,
-      "depth": 125.5,
-      "magnitude": 2.5,
-      "place": "73 km S of Kokhanok, Alaska",
-      "time": "2026-12-10T05:49:29.463Z"
+      "id": "aka2026ymhisw",
+      "latitude": 65.22,
+      "longitude": -149.399,
+      "depth": 10.6,
+      "magnitude": 2.7,
+      "place": "8 km NNW of Minto, Alaska",
+      "time": "2026-12-11T11:54:09.865Z"
     },
     {
-      "id": "aka2026yjwagb",
-      "latitude": 62.924,
-      "longitude": -151.25,
-      "depth": 126.6,
+      "id": "aka2026ymduyo",
+      "latitude": 65.21,
+      "longitude": -149.413,
+      "depth": 7.7,
+      "magnitude": 2.7,
+      "place": "7 km NNW of Minto, Alaska",
+      "time": "2026-12-11T10:08:18.789Z"
+    },
+    {
+      "id": "aka2026ylaqed",
+      "latitude": 61.071,
+      "longitude": -150.935,
+      "depth": 57.8,
+      "magnitude": 2.7,
+      "place": "10 km E of Tyonek, Alaska",
+      "time": "2026-12-10T19:33:20.814Z"
+    },
+    {
+      "id": "hv75083397",
+      "latitude": 19.3374996185303,
+      "longitude": -155.838500976562,
+      "depth": 15.8599996566772,
+      "magnitude": 2.66,
+      "place": "13 km SSE of Honaunau-Napoopoo, Hawaii",
+      "time": "2026-12-11T04:01:27.980Z"
+    },
+    {
+      "id": "aka2026ylwwnd",
+      "latitude": 65.235,
+      "longitude": -149.416,
+      "depth": 9.9,
+      "magnitude": 2.6,
+      "place": "9 km NNW of Minto, Alaska",
+      "time": "2026-12-11T06:40:12.792Z"
+    },
+    {
+      "id": "hv75083302",
+      "latitude": 18.992000579834,
+      "longitude": -155.407165527344,
+      "depth": 37.3400001525879,
+      "magnitude": 2.56,
+      "place": "20 km ESE of Naalehu, Hawaii",
+      "time": "2026-12-11T01:43:36.590Z"
+    },
+    {
+      "id": "nc75476861",
+      "latitude": 36.5828323364258,
+      "longitude": -121.212997436523,
+      "depth": 7.3899998664856,
+      "magnitude": 2.51,
+      "place": "8 km NW of Pinnacles, CA",
+      "time": "2026-12-11T12:47:26.200Z"
+    },
+    {
+      "id": "aka2026ylzcgf",
+      "latitude": 60.006,
+      "longitude": -152.623,
+      "depth": 93.4,
       "magnitude": 2.5,
-      "place": "53 km NNW of Petersville, Alaska",
-      "time": "2026-12-10T04:15:14.092Z"
+      "place": "50 km W of Happy Valley, Alaska",
+      "time": "2026-12-11T07:46:47.366Z"
+    },
+    {
+      "id": "aka2026ylxpyt",
+      "latitude": 61.727,
+      "longitude": -154.214,
+      "depth": 5,
+      "magnitude": 2.5,
+      "place": "76 km ENE of Lime Village, Alaska",
+      "time": "2026-12-11T07:02:38.798Z"
+    },
+    {
+      "id": "aka2026ylaryx",
+      "latitude": 63.581,
+      "longitude": -150.691,
+      "depth": 5,
+      "magnitude": 2.5,
+      "place": "51 km E of Denali National Park, Alaska",
+      "time": "2026-12-10T19:35:15.891Z"
+    },
+    {
+      "id": "nc75476446",
+      "latitude": 40.283332824707,
+      "longitude": -124.567337036133,
+      "depth": 9.38000011444092,
+      "magnitude": 2.48,
+      "place": "24 km W of Petrolia, CA",
+      "time": "2026-12-10T17:25:17.570Z"
     }
   ],
   "weatherSamples": [
     {
       "latitude": 64.15,
       "longitude": -21.94,
-      "temperature": 0.7,
-      "wind": 29.2
+      "temperature": 4.4,
+      "wind": 5.4
     },
     {
       "latitude": 35.68,
       "longitude": 139.69,
-      "temperature": 6,
-      "wind": 8.5
+      "temperature": 8.9,
+      "wind": 2.5
     },
     {
       "latitude": 1.35,
       "longitude": 103.82,
-      "temperature": 25.6,
-      "wind": 0.9
+      "temperature": 26,
+      "wind": 3.4
     },
     {
       "latitude": -33.87,
       "longitude": 151.21,
-      "temperature": 19.9,
-      "wind": 1.8
+      "temperature": 21.4,
+      "wind": 8.9
     },
     {
       "latitude": -1.29,
       "longitude": 36.82,
       "temperature": 23.2,
-      "wind": 16.8
+      "wind": 17.1
     },
     {
       "latitude": 51.51,
       "longitude": -0.13,
-      "temperature": 11.7,
-      "wind": 15.8
+      "temperature": 6.5,
+      "wind": 8.6
     },
     {
       "latitude": 40.71,
       "longitude": -74.01,
-      "temperature": 5.7,
-      "wind": 7.7
+      "temperature": 6.5,
+      "wind": 8.1
     },
     {
       "latitude": -23.55,
       "longitude": -46.63,
-      "temperature": 24.3,
-      "wind": 14
+      "temperature": 27,
+      "wind": 10
     },
     {
       "latitude": 31.23,
       "longitude": 121.47,
-      "temperature": 5.2,
-      "wind": 6.4
+      "temperature": 7.1,
+      "wind": 7.1
     },
     {
       "latitude": 19.43,
       "longitude": -99.13,
-      "temperature": 12.3,
-      "wind": 4
+      "temperature": 10.4,
+      "wind": 1.8
     },
     {
       "latitude": 37.77,
       "longitude": -122.42,
-      "temperature": 7.3,
-      "wind": 11.8
+      "temperature": 8.1,
+      "wind": 15.3
     },
     {
       "latitude": -34.6,
       "longitude": -58.38,
-      "temperature": 24.9,
-      "wind": 22.9
+      "temperature": 23.7,
+      "wind": 8.2
     }
   ],
   "sources": [
