@@ -1,26 +1,26 @@
 [
   {
     "date": "2026-12-16",
-    "seed": 3593646641,
+    "seed": 3147632238,
     "summary": "今天的地球，在低声而持续地呼吸。",
     "status": "live",
     "metrics": {
-      "earthquakeCount": 38,
-      "maxMagnitude": 5.3,
-      "averageDepth": 78,
+      "earthquakeCount": 50,
+      "maxMagnitude": 5.7,
+      "averageDepth": 75.3,
       "kpIndex": 2,
-      "solarWind": 425,
-      "meanTemperature": 16.2,
-      "meanWind": 9.7,
+      "solarWind": 382,
+      "meanTemperature": 14.4,
+      "meanWind": 11.1,
       "moonPhase": 0.2389
     },
     "palette": {
-      "void": "hsl(233 38% 5%)",
-      "ink": "hsl(211 44% 9%)",
-      "aurora": "hsl(210.55555555555554 88% 65%)",
-      "tide": "hsl(277 76% 58.666666666666664%)",
-      "ember": "hsl(35.97333333333333 96% 66%)",
-      "mist": "hsl(7 42% 87%)"
+      "void": "hsl(252 38% 5%)",
+      "ink": "hsl(230 44% 9%)",
+      "aurora": "hsl(229.55555555555554 88% 65%)",
+      "tide": "hsl(296 76% 58.666666666666664%)",
+      "ember": "hsl(35.013333333333335 96% 66%)",
+      "mist": "hsl(26 42% 87%)"
     }
   },
   {
