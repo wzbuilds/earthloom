@@ -1,5 +1,29 @@
 [
   {
+    "date": "2026-12-25",
+    "seed": 3996102524,
+    "summary": "今天的地球，在低声而持续地呼吸。",
+    "status": "live",
+    "metrics": {
+      "earthquakeCount": 33,
+      "maxMagnitude": 5.4,
+      "averageDepth": 53.5,
+      "kpIndex": 4,
+      "solarWind": 595,
+      "meanTemperature": 15,
+      "meanWind": 14.9,
+      "moonPhase": 0.5436
+    },
+    "palette": {
+      "void": "hsl(230 38% 5%)",
+      "ink": "hsl(208 44% 9%)",
+      "aurora": "hsl(219.11111111111111 88% 65%)",
+      "tide": "hsl(274 76% 61.333333333333336%)",
+      "ember": "hsl(35.333333333333336 96% 66%)",
+      "mist": "hsl(4 42% 87%)"
+    }
+  },
+  {
     "date": "2026-12-24",
     "seed": 2823554878,
     "summary": "磁暴把今天织成了明亮的极光。",
@@ -1413,30 +1437,6 @@
       "tide": "hsl(275 76% 57.333333333333336%)",
       "ember": "hsl(36.61333333333333 96% 66%)",
       "mist": "hsl(5 42% 87%)"
-    }
-  },
-  {
-    "date": "2026-10-24",
-    "seed": 3666683863,
-    "summary": "深处的震动在织面上留下了宽阔回声。",
-    "status": "live",
-    "metrics": {
-      "earthquakeCount": 41,
-      "maxMagnitude": 6.9,
-      "averageDepth": 74,
-      "kpIndex": 2,
-      "solarWind": 406,
-      "meanTemperature": 15.5,
-      "meanWind": 9.5,
-      "moonPhase": 0.4441
-    },
-    "palette": {
-      "void": "hsl(253 38% 5%)",
-      "ink": "hsl(231 44% 9%)",
-      "aurora": "hsl(230.55555555555554 88% 65%)",
-      "tide": "hsl(297 76% 58.666666666666664%)",
-      "ember": "hsl(35.6 96% 66%)",
-      "mist": "hsl(27 42% 87%)"
     }
   }
 ]
