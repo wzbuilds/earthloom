@@ -1,0 +1,435 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T06:55:46.048Z",
+  "timeZone": "Asia/Shanghai",
+  "status": "live",
+  "seed": 462833388,
+  "summary": "今天的地球，在低声而持续地呼吸。",
+  "metrics": {
+    "earthquakeCount": 35,
+    "maxMagnitude": 5.6,
+    "averageDepth": 76.1,
+    "kpIndex": 4,
+    "solarWind": 495,
+    "meanTemperature": 14.9,
+    "meanWind": 10.8,
+    "moonPhase": 0.6791
+  },
+  "palette": {
+    "void": "hsl(246 38% 5%)",
+    "ink": "hsl(224 44% 9%)",
+    "aurora": "hsl(235.11111111111111 88% 65%)",
+    "tide": "hsl(290 76% 61.333333333333336%)",
+    "ember": "hsl(35.28 96% 66%)",
+    "mist": "hsl(20 42% 87%)"
+  },
+  "earthquakes": [
+    {
+      "id": "us7000u8z1",
+      "latitude": -17.9939,
+      "longitude": -177.8961,
+      "depth": 618.708,
+      "magnitude": 5.6,
+      "place": "295 km E of Levuka, Fiji",
+      "time": "2026-12-28T07:08:44.591Z"
+    },
+    {
+      "id": "us7000u928",
+      "latitude": 12.8949,
+      "longitude": -90.1782,
+      "depth": 26.168,
+      "magnitude": 5.3,
+      "place": "86 km SSW of Acajutla, El Salvador",
+      "time": "2026-12-28T19:48:14.766Z"
+    },
+    {
+      "id": "us7000u91t",
+      "latitude": 0.5208,
+      "longitude": 126.9013,
+      "depth": 64.499,
+      "magnitude": 5.1,
+      "place": "61 km WSW of Ternate, Indonesia",
+      "time": "2026-12-28T18:45:33.494Z"
+    },
+    {
+      "id": "us7000u94w",
+      "latitude": -14.2084,
+      "longitude": -13.7961,
+      "depth": 10,
+      "magnitude": 5,
+      "place": "southern Mid-Atlantic Ridge",
+      "time": "2026-12-29T04:46:17.367Z"
+    },
+    {
+      "id": "us7000u8zz",
+      "latitude": 35.4687,
+      "longitude": 26.6019,
+      "depth": 10,
+      "magnitude": 5,
+      "place": "29 km W of Fry, Greece",
+      "time": "2026-12-28T11:26:32.865Z"
+    },
+    {
+      "id": "us7000u8zv",
+      "latitude": 35.572,
+      "longitude": 26.5551,
+      "depth": 10,
+      "magnitude": 5,
+      "place": "37 km WNW of Fry, Greece",
+      "time": "2026-12-28T10:27:14.919Z"
+    },
+    {
+      "id": "us7000u90m",
+      "latitude": -21.0791,
+      "longitude": -178.5066,
+      "depth": 535.469,
+      "magnitude": 4.9,
+      "place": "Fiji region",
+      "time": "2026-12-28T14:25:23.613Z"
+    },
+    {
+      "id": "us7000u93a",
+      "latitude": -31.2929,
+      "longitude": 58.3322,
+      "depth": 10,
+      "magnitude": 4.7,
+      "place": "Southwest Indian Ridge",
+      "time": "2026-12-29T01:08:14.392Z"
+    },
+    {
+      "id": "us7000u921",
+      "latitude": 13.291,
+      "longitude": 50.3283,
+      "depth": 10,
+      "magnitude": 4.7,
+      "place": "153 km NNW of Caluula, Somalia",
+      "time": "2026-12-28T19:28:21.711Z"
+    },
+    {
+      "id": "us7000u91j",
+      "latitude": 36.8105,
+      "longitude": 71.0275,
+      "depth": 92.231,
+      "magnitude": 4.5,
+      "place": "18 km ESE of Jurm, Afghanistan",
+      "time": "2026-12-28T17:47:07.498Z"
+    },
+    {
+      "id": "us7000u8zy",
+      "latitude": 51.5955,
+      "longitude": 176.8934,
+      "depth": 10,
+      "magnitude": 4.5,
+      "place": "289 km ESE of Attu Station, Alaska",
+      "time": "2026-12-28T11:03:54.130Z"
+    },
+    {
+      "id": "us7000u8z2",
+      "latitude": -29.7404,
+      "longitude": -71.4942,
+      "depth": 50.372,
+      "magnitude": 4.5,
+      "place": "27 km NNW of Coquimbo, Chile",
+      "time": "2026-12-28T07:21:05.135Z"
+    },
+    {
+      "id": "us7000u8zh",
+      "latitude": -4.3142,
+      "longitude": 153.3747,
+      "depth": 130.149,
+      "magnitude": 4.4,
+      "place": "122 km E of Kokopo, Papua New Guinea",
+      "time": "2026-12-28T08:44:07.909Z"
+    },
+    {
+      "id": "us7000u933",
+      "latitude": 37.3475,
+      "longitude": 71.7786,
+      "depth": 126.696,
+      "magnitude": 4.2,
+      "place": "25 km SE of Khorugh, Tajikistan",
+      "time": "2026-12-29T00:05:24.449Z"
+    },
+    {
+      "id": "us7000u92r",
+      "latitude": 36.6422,
+      "longitude": 71.0243,
+      "depth": 198.71,
+      "magnitude": 4.2,
+      "place": "29 km SE of Jurm, Afghanistan",
+      "time": "2026-12-28T21:42:14.206Z"
+    },
+    {
+      "id": "us7000u900",
+      "latitude": 53.3349,
+      "longitude": -165.5665,
+      "depth": 17.857,
+      "magnitude": 4.1,
+      "place": "87 km SE of Unalaska, Alaska",
+      "time": "2026-12-28T11:27:59.379Z"
+    },
+    {
+      "id": "pr71542388",
+      "latitude": 19.2163333333333,
+      "longitude": -65.1505,
+      "depth": 75.06,
+      "magnitude": 3.43,
+      "place": "99 km NNW of Charlotte Amalie, U.S. Virgin Islands",
+      "time": "2026-12-28T17:55:04.220Z"
+    },
+    {
+      "id": "ci41381455",
+      "latitude": 32.4045,
+      "longitude": -115.22134,
+      "depth": 6.31,
+      "magnitude": 3.18,
+      "place": "6 km NNW of Delta, B.C., MX",
+      "time": "2026-12-28T13:33:26.970Z"
+    },
+    {
+      "id": "aka2026zssmyl",
+      "latitude": 51.742,
+      "longitude": -173.71,
+      "depth": 20.2,
+      "magnitude": 3.1,
+      "place": "60 km SSE of Atka, Alaska",
+      "time": "2026-12-29T01:17:31.732Z"
+    },
+    {
+      "id": "aka2026zsoifg",
+      "latitude": 54.417,
+      "longitude": -159.834,
+      "depth": 26.6,
+      "magnitude": 3.1,
+      "place": "110 km SSE of Sand Point, Alaska",
+      "time": "2026-12-28T23:11:55.788Z"
+    },
+    {
+      "id": "tx2026zntsph",
+      "latitude": 31.902,
+      "longitude": -102.054,
+      "depth": 8.4473,
+      "magnitude": 3.1,
+      "place": "10 km SSE of Midland, Texas",
+      "time": "2026-12-28T14:22:26.726Z"
+    },
+    {
+      "id": "aka2026zrssrz",
+      "latitude": 53.785,
+      "longitude": -164.158,
+      "depth": 14.8,
+      "magnitude": 3.1,
+      "place": "113 km ESE of Akutan, Alaska",
+      "time": "2026-12-28T12:24:32.983Z"
+    },
+    {
+      "id": "aka2026zrqwyn",
+      "latitude": 58.715,
+      "longitude": -154.78,
+      "depth": 133.1,
+      "magnitude": 3.1,
+      "place": "80 km S of Kokhanok, Alaska",
+      "time": "2026-12-28T11:29:48.149Z"
+    },
+    {
+      "id": "aka2026zrkzwr",
+      "latitude": 53.617,
+      "longitude": -165.775,
+      "depth": 28.9,
+      "magnitude": 3,
+      "place": "57 km S of Akutan, Alaska",
+      "time": "2026-12-28T08:32:55.358Z"
+    },
+    {
+      "id": "aka2026zrivcc",
+      "latitude": 52.649,
+      "longitude": -168.81,
+      "depth": 39.3,
+      "magnitude": 3,
+      "place": "32 km S of Nikolski, Alaska",
+      "time": "2026-12-28T07:27:25.819Z"
+    },
+    {
+      "id": "uu80168866",
+      "latitude": 38.5215,
+      "longitude": -112.881,
+      "depth": 2.48,
+      "magnitude": 2.97,
+      "place": "17 km NE of Milford, Utah",
+      "time": "2026-12-28T15:39:49.100Z"
+    },
+    {
+      "id": "pr71542383",
+      "latitude": 17.3143333333333,
+      "longitude": -66.9613333333333,
+      "depth": 9.16,
+      "magnitude": 2.96,
+      "place": "72 km S of Guánica, Puerto Rico",
+      "time": "2026-12-28T14:10:06.200Z"
+    },
+    {
+      "id": "aka2026zrtafa",
+      "latitude": 53.76,
+      "longitude": -164.126,
+      "depth": 9.4,
+      "magnitude": 2.9,
+      "place": "116 km ESE of Akutan, Alaska",
+      "time": "2026-12-28T12:33:09.221Z"
+    },
+    {
+      "id": "aka2026zriqla",
+      "latitude": 59.149,
+      "longitude": -151.962,
+      "depth": 53.2,
+      "magnitude": 2.8,
+      "place": "23 km S of Nanwalek, Alaska",
+      "time": "2026-12-28T07:22:11.914Z"
+    },
+    {
+      "id": "aka2026zrrzsq",
+      "latitude": 59.732,
+      "longitude": -152.926,
+      "depth": 96.9,
+      "magnitude": 2.7,
+      "place": "61 km W of Anchor Point, Alaska",
+      "time": "2026-12-28T12:02:47.874Z"
+    },
+    {
+      "id": "hv75091157",
+      "latitude": 19.199499130249,
+      "longitude": -155.373840332031,
+      "depth": 30.1700000762939,
+      "magnitude": 2.64,
+      "place": "11 km E of Pāhala, Hawaii",
+      "time": "2026-12-29T05:09:20.400Z"
+    },
+    {
+      "id": "pr71542413",
+      "latitude": 18.2515,
+      "longitude": -66.1261666666667,
+      "depth": 48.82,
+      "magnitude": 2.61,
+      "place": "2 km WSW of Aguas Buenas, Puerto Rico",
+      "time": "2026-12-28T23:55:54.600Z"
+    },
+    {
+      "id": "aka2026zrurzv",
+      "latitude": 58.975,
+      "longitude": -154.79,
+      "depth": 139.8,
+      "magnitude": 2.6,
+      "place": "51 km S of Kokhanok, Alaska",
+      "time": "2026-12-28T13:23:41.017Z"
+    },
+    {
+      "id": "hv75091072",
+      "latitude": 19.3999996185303,
+      "longitude": -155.294494628906,
+      "depth": 0.550000011920929,
+      "magnitude": 2.54,
+      "place": "7 km SW of Volcano, Hawaii",
+      "time": "2026-12-29T02:41:27.140Z"
+    },
+    {
+      "id": "aka2026zrizcp",
+      "latitude": 56.879,
+      "longitude": -156.08,
+      "depth": 0.5,
+      "magnitude": 2.5,
+      "place": "106 km SE of Ugashik, Alaska",
+      "time": "2026-12-28T07:32:02.425Z"
+    }
+  ],
+  "weatherSamples": [
+    {
+      "latitude": 64.15,
+      "longitude": -21.94,
+      "temperature": 0.8,
+      "wind": 9.7
+    },
+    {
+      "latitude": 35.68,
+      "longitude": 139.69,
+      "temperature": 10.6,
+      "wind": 1.9
+    },
+    {
+      "latitude": 1.35,
+      "longitude": 103.82,
+      "temperature": 29.5,
+      "wind": 13
+    },
+    {
+      "latitude": -33.87,
+      "longitude": 151.21,
+      "temperature": 26.7,
+      "wind": 21
+    },
+    {
+      "latitude": -1.29,
+      "longitude": 36.82,
+      "temperature": 20.8,
+      "wind": 9.4
+    },
+    {
+      "latitude": 51.51,
+      "longitude": -0.13,
+      "temperature": 7.3,
+      "wind": 13
+    },
+    {
+      "latitude": 40.71,
+      "longitude": -74.01,
+      "temperature": 3.9,
+      "wind": 16.5
+    },
+    {
+      "latitude": -23.55,
+      "longitude": -46.63,
+      "temperature": 22.8,
+      "wind": 8.6
+    },
+    {
+      "latitude": 31.23,
+      "longitude": 121.47,
+      "temperature": 10.1,
+      "wind": 8.3
+    },
+    {
+      "latitude": 19.43,
+      "longitude": -99.13,
+      "temperature": 13.4,
+      "wind": 6.4
+    },
+    {
+      "latitude": 37.77,
+      "longitude": -122.42,
+      "temperature": 9.7,
+      "wind": 8.9
+    },
+    {
+      "latitude": -34.6,
+      "longitude": -58.38,
+      "temperature": 23,
+      "wind": 12.5
+    }
+  ],
+  "sources": [
+    {
+      "label": "USGS Earthquake Hazards Program",
+      "url": "https://earthquake.usgs.gov/fdsnws/event/1/",
+      "status": "live"
+    },
+    {
+      "label": "NOAA Space Weather Prediction Center",
+      "url": "https://services.swpc.noaa.gov/",
+      "status": "live"
+    },
+    {
+      "label": "Open-Meteo",
+      "url": "https://open-meteo.com/",
+      "status": "live"
+    }
+  ]
+}
