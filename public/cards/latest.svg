@@ -1,41 +1,41 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1060" height="440" viewBox="0 0 1060 440" role="img" aria-labelledby="title desc">
-  <title id="title">Earthloom — 2026-12-30</title>
-  <desc id="desc">今天的地球，在低声而持续地呼吸。 Earthquakes 41, Kp 4, solar wind 574 km/s.</desc>
+  <title id="title">Earthloom — 2026-12-31</title>
+  <desc id="desc">深处的震动在织面上留下了宽阔回声。 Earthquakes 64, Kp 3, solar wind 508 km/s.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="hsl(238 38% 5%)"/><stop offset="0.52" stop-color="hsl(216 44% 9%)"/><stop offset="1" stop-color="#11101b"/></linearGradient>
-    <linearGradient id="thread"><stop stop-color="hsl(227.11111111111111 88% 65%)"/><stop offset="0.5" stop-color="hsl(282 76% 61.333333333333336%)"/><stop offset="1" stop-color="hsl(35.333333333333336 96% 66%)"/></linearGradient>
-    <radialGradient id="halo"><stop stop-color="hsl(227.11111111111111 88% 65%)" stop-opacity=".32"/><stop offset="1" stop-color="hsl(227.11111111111111 88% 65%)" stop-opacity="0"/></radialGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="hsl(252 38% 5%)"/><stop offset="0.52" stop-color="hsl(230 44% 9%)"/><stop offset="1" stop-color="#11101b"/></linearGradient>
+    <linearGradient id="thread"><stop stop-color="hsl(235.33333333333334 88% 65%)"/><stop offset="0.5" stop-color="hsl(296 76% 60%)"/><stop offset="1" stop-color="hsl(34.32 96% 66%)"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="hsl(235.33333333333334 88% 65%)" stop-opacity=".32"/><stop offset="1" stop-color="hsl(235.33333333333334 88% 65%)" stop-opacity="0"/></radialGradient>
     <filter id="soft"><feGaussianBlur stdDeviation="24"/></filter>
   </defs>
   <rect width="1060" height="440" rx="30" fill="url(#bg)"/>
   <circle cx="820" cy="190" r="170" fill="url(#halo)" filter="url(#soft)"/>
-  <path d="M48 188 C250 148, 380 228, 530 188 S810 148, 1012 192" fill="none" stroke="url(#thread)" stroke-width="1.8" opacity="0.18"/>
-  <path d="M48 214 C250 168, 380 260, 530 214 S810 168, 1012 218" fill="none" stroke="url(#thread)" stroke-width="0.8" opacity="0.22499999999999998"/>
-  <path d="M48 240 C250 191, 380 289, 530 240 S810 191, 1012 244" fill="none" stroke="url(#thread)" stroke-width="0.8" opacity="0.27"/>
-  <path d="M48 266 C250 216, 380 316, 530 266 S810 216, 1012 270" fill="none" stroke="url(#thread)" stroke-width="1.8" opacity="0.315"/>
-  <path d="M48 292 C250 258, 380 326, 530 292 S810 258, 1012 296" fill="none" stroke="url(#thread)" stroke-width="0.8" opacity="0.36"/>
-  <path d="M48 318 C250 275, 380 361, 530 318 S810 275, 1012 322" fill="none" stroke="url(#thread)" stroke-width="0.8" opacity="0.40499999999999997"/>
-  <path d="M48 344 C250 297, 380 391, 530 344 S810 297, 1012 348" fill="none" stroke="url(#thread)" stroke-width="1.8" opacity="0.45"/>
-  <path d="M48 370 C250 321, 380 419, 530 370 S810 321, 1012 374" fill="none" stroke="url(#thread)" stroke-width="0.8" opacity="0.495"/>
-  <circle cx="72.4" cy="313.7" r="9.2" fill="none" stroke="hsl(35.333333333333336 96% 66%)" stroke-opacity="0.28"/>
-  <circle cx="964.5" cy="300.5" r="8.9" fill="none" stroke="hsl(35.333333333333336 96% 66%)" stroke-opacity="0.31"/>
-  <circle cx="899.3" cy="230.3" r="8.9" fill="none" stroke="hsl(35.333333333333336 96% 66%)" stroke-opacity="0.33"/>
-  <circle cx="304" cy="340.1" r="8.8" fill="none" stroke="hsl(35.333333333333336 96% 66%)" stroke-opacity="0.36"/>
-  <circle cx="962.3" cy="299.3" r="8.8" fill="none" stroke="hsl(35.333333333333336 96% 66%)" stroke-opacity="0.38"/>
-  <circle cx="462" cy="366.6" r="8.6" fill="none" stroke="hsl(35.333333333333336 96% 66%)" stroke-opacity="0.41"/>
-  <circle cx="938" cy="218.8" r="8.2" fill="none" stroke="hsl(35.333333333333336 96% 66%)" stroke-opacity="0.43"/>
-  <circle cx="338.6" cy="275.9" r="8.2" fill="none" stroke="hsl(35.333333333333336 96% 66%)" stroke-opacity="0.46"/>
-  <circle cx="904.6" cy="248.1" r="8.1" fill="none" stroke="hsl(35.333333333333336 96% 66%)" stroke-opacity="0.48"/>
-  <circle cx="861.6" cy="280.5" r="7.9" fill="none" stroke="hsl(35.333333333333336 96% 66%)" stroke-opacity="0.51"/>
-  <circle cx="345.3" cy="330.3" r="7.9" fill="none" stroke="hsl(35.333333333333336 96% 66%)" stroke-opacity="0.53"/>
-  <circle cx="60.5" cy="318.6" r="7.8" fill="none" stroke="hsl(35.333333333333336 96% 66%)" stroke-opacity="0.56"/>
-  <text x="48" y="62" fill="hsl(12 42% 87%)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="4">EARTHLOOM / DAILY PORTRAIT</text>
-  <text x="48" y="116" fill="#fff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="34" font-weight="620">2026-12-30</text>
-  <text x="48" y="392" fill="hsl(12 42% 87%)" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15">今天的地球，在低声而持续地呼吸。</text>
-  <text x="1012" y="62" text-anchor="end" fill="hsl(227.11111111111111 88% 65%)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">LIVE DATA · 00E31AE4</text>
-  <g fill="hsl(12 42% 87%)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">
-    <text x="620" y="392">QUAKES 41</text><text x="744" y="392">KP 4</text><text x="824" y="392">WIND 574 KM/S</text>
+  <path d="M48 188 C250 188, 380 188, 530 188 S810 188, 1012 192" fill="none" stroke="url(#thread)" stroke-width="1.8" opacity="0.18"/>
+  <path d="M48 214 C250 222, 380 206, 530 214 S810 222, 1012 218" fill="none" stroke="url(#thread)" stroke-width="0.8" opacity="0.22499999999999998"/>
+  <path d="M48 240 C250 235, 380 245, 530 240 S810 235, 1012 244" fill="none" stroke="url(#thread)" stroke-width="0.8" opacity="0.27"/>
+  <path d="M48 266 C250 255, 380 277, 530 266 S810 255, 1012 270" fill="none" stroke="url(#thread)" stroke-width="1.8" opacity="0.315"/>
+  <path d="M48 292 C250 295, 380 289, 530 292 S810 295, 1012 296" fill="none" stroke="url(#thread)" stroke-width="0.8" opacity="0.36"/>
+  <path d="M48 318 C250 328, 380 308, 530 318 S810 328, 1012 322" fill="none" stroke="url(#thread)" stroke-width="0.8" opacity="0.40499999999999997"/>
+  <path d="M48 344 C250 357, 380 331, 530 344 S810 357, 1012 348" fill="none" stroke="url(#thread)" stroke-width="1.8" opacity="0.45"/>
+  <path d="M48 370 C250 368, 380 372, 530 370 S810 368, 1012 374" fill="none" stroke="url(#thread)" stroke-width="0.8" opacity="0.495"/>
+  <circle cx="823.2" cy="297.7" r="10.1" fill="none" stroke="hsl(34.32 96% 66%)" stroke-opacity="0.28"/>
+  <circle cx="355" cy="317.2" r="10.1" fill="none" stroke="hsl(34.32 96% 66%)" stroke-opacity="0.31"/>
+  <circle cx="74.6" cy="305.7" r="9.3" fill="none" stroke="hsl(34.32 96% 66%)" stroke-opacity="0.33"/>
+  <circle cx="761.5" cy="302" r="8.9" fill="none" stroke="hsl(34.32 96% 66%)" stroke-opacity="0.36"/>
+  <circle cx="78.7" cy="308.6" r="8.5" fill="none" stroke="hsl(34.32 96% 66%)" stroke-opacity="0.38"/>
+  <circle cx="63" cy="309.1" r="8.2" fill="none" stroke="hsl(34.32 96% 66%)" stroke-opacity="0.41"/>
+  <circle cx="482.3" cy="285.2" r="8.2" fill="none" stroke="hsl(34.32 96% 66%)" stroke-opacity="0.43"/>
+  <circle cx="592.1" cy="238" r="8.2" fill="none" stroke="hsl(34.32 96% 66%)" stroke-opacity="0.46"/>
+  <circle cx="860.9" cy="272.4" r="8.2" fill="none" stroke="hsl(34.32 96% 66%)" stroke-opacity="0.48"/>
+  <circle cx="683.1" cy="327.1" r="8.1" fill="none" stroke="hsl(34.32 96% 66%)" stroke-opacity="0.51"/>
+  <circle cx="269.1" cy="260.7" r="8.1" fill="none" stroke="hsl(34.32 96% 66%)" stroke-opacity="0.53"/>
+  <circle cx="352.7" cy="315.4" r="7.9" fill="none" stroke="hsl(34.32 96% 66%)" stroke-opacity="0.56"/>
+  <text x="48" y="62" fill="hsl(26 42% 87%)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="4">EARTHLOOM / DAILY PORTRAIT</text>
+  <text x="48" y="116" fill="#fff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="34" font-weight="620">2026-12-31</text>
+  <text x="48" y="392" fill="hsl(26 42% 87%)" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15">深处的震动在织面上留下了宽阔回声。</text>
+  <text x="1012" y="62" text-anchor="end" fill="hsl(235.33333333333334 88% 65%)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">LIVE DATA · B89A835C</text>
+  <g fill="hsl(26 42% 87%)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">
+    <text x="620" y="392">QUAKES 64</text><text x="744" y="392">KP 3</text><text x="824" y="392">WIND 508 KM/S</text>
   </g>
   <rect x="1" y="1" width="1058" height="438" rx="29" fill="none" stroke="#fff" stroke-opacity=".11"/>
 </svg>
