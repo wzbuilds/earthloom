@@ -1,5 +1,29 @@
 [
   {
+    "date": "2027-01-01",
+    "seed": 270100656,
+    "summary": "今天的地球，在低声而持续地呼吸。",
+    "status": "live",
+    "metrics": {
+      "earthquakeCount": 49,
+      "maxMagnitude": 5.1,
+      "averageDepth": 29,
+      "kpIndex": 3,
+      "solarWind": 569,
+      "meanTemperature": 12.1,
+      "meanWind": 10,
+      "moonPhase": 0.7807
+    },
+    "palette": {
+      "void": "hsl(222 38% 5%)",
+      "ink": "hsl(200 44% 9%)",
+      "aurora": "hsl(205.33333333333334 88% 65%)",
+      "tide": "hsl(266 76% 60%)",
+      "ember": "hsl(33.78666666666667 96% 66%)",
+      "mist": "hsl(356 42% 87%)"
+    }
+  },
+  {
     "date": "2026-12-31",
     "seed": 3097133916,
     "summary": "深处的震动在织面上留下了宽阔回声。",
@@ -1413,30 +1437,6 @@
       "tide": "hsl(266 76% 62.666666666666664%)",
       "ember": "hsl(36.346666666666664 96% 66%)",
       "mist": "hsl(356 42% 87%)"
-    }
-  },
-  {
-    "date": "2026-10-31",
-    "seed": 1517038622,
-    "summary": "今天的地球，在低声而持续地呼吸。",
-    "status": "live",
-    "metrics": {
-      "earthquakeCount": 42,
-      "maxMagnitude": 5.1,
-      "averageDepth": 80.6,
-      "kpIndex": 4,
-      "solarWind": 388,
-      "meanTemperature": 17,
-      "meanWind": 9.9,
-      "moonPhase": 0.6812
-    },
-    "palette": {
-      "void": "hsl(230 38% 5%)",
-      "ink": "hsl(208 44% 9%)",
-      "aurora": "hsl(219.11111111111111 88% 65%)",
-      "tide": "hsl(274 76% 61.333333333333336%)",
-      "ember": "hsl(36.4 96% 66%)",
-      "mist": "hsl(4 42% 87%)"
     }
   }
 ]
